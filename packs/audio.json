@@ -1,0 +1,335 @@
+{
+ "format": 1,
+ "icon": "speaker.wave.2",
+ "id": "audio",
+ "name": "Audio",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Name files 0001.mp3, 0002.mp3… in a folder called mp3.",
+   "datasheet": "",
+   "id": "audio:dfplayer",
+   "layout": "chip",
+   "maker": "",
+   "mistakes": [
+    "No 1kΩ resistor on RX, causing noise",
+    "Speaker larger than 3W"
+   ],
+   "name": "MP3 player (DFPlayer Mini)",
+   "notes": "A complete MP3 player: put files on a card and play them by number over serial, or with buttons. It can drive a small speaker directly.",
+   "partNumber": "DFR0299",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 3.2–5V."
+    },
+    {
+     "name": "RX",
+     "note": "Serial in, through a 1kΩ resistor."
+    },
+    {
+     "name": "TX",
+     "note": "Serial out."
+    },
+    {
+     "name": "DAC_R",
+     "note": "Line out, right."
+    },
+    {
+     "name": "DAC_L",
+     "note": "Line out, left."
+    },
+    {
+     "name": "SPK1",
+     "note": "Speaker +."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "SPK2",
+     "note": "Speaker −."
+    },
+    {
+     "name": "IO1",
+     "note": "Button: previous / volume down."
+    },
+    {
+     "name": "GND2",
+     "note": "Ground."
+    },
+    {
+     "name": "IO2",
+     "note": "Button: next / volume up."
+    },
+    {
+     "name": "ADKEY1",
+     "note": "Resistor-ladder buttons."
+    },
+    {
+     "name": "ADKEY2",
+     "note": "Resistor-ladder buttons."
+    },
+    {
+     "name": "USB+",
+     "note": "USB data +."
+    },
+    {
+     "name": "USB−",
+     "note": "USB data −."
+    },
+    {
+     "name": "BUSY",
+     "note": "Low while playing."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 7,
+   "summary": "Plays MP3s from a microSD card.",
+   "supplierCode": "",
+   "uses": [
+    "Talking toys and doorbells",
+    "Sound effects"
+   ],
+   "value": "DFPlayer Mini"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "audio:max98357",
+   "layout": "row",
+   "maker": "Analog Devices",
+   "mistakes": [
+    "Connecting the speaker to ground; both speaker pins are outputs"
+   ],
+   "name": "I²S amplifier (MAX98357A)",
+   "notes": "Takes digital audio (I²S) straight from a microcontroller and drives a speaker, with no separate DAC.",
+   "partNumber": "MAX98357A",
+   "pins": [
+    {
+     "name": "LRC",
+     "note": "Word select (LRCLK)."
+    },
+    {
+     "name": "BCLK",
+     "note": "Bit clock."
+    },
+    {
+     "name": "DIN",
+     "note": "Audio data."
+    },
+    {
+     "name": "GAIN",
+     "note": "Gain select; leave open for 9dB."
+    },
+    {
+     "name": "SD",
+     "note": "Shutdown / channel select."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VIN",
+     "note": "Power, 2.5–5.5V."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A 3W digital amplifier for ESP32 and Pico sound.",
+   "supplierCode": "",
+   "uses": [
+    "Internet radios and voice assistants"
+   ],
+   "value": "MAX98357A"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "audio:pam8403",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Joining speaker − to ground (both are driven)"
+   ],
+   "name": "Stereo amplifier (PAM8403)",
+   "notes": "A class-D amplifier that runs from 5V and drives two small speakers.",
+   "partNumber": "PAM8403",
+   "pins": [
+    {
+     "name": "L",
+     "note": "Left audio in."
+    },
+    {
+     "name": "G",
+     "note": "Audio ground."
+    },
+    {
+     "name": "R",
+     "note": "Right audio in."
+    },
+    {
+     "name": "+5V",
+     "note": "Power, 5V."
+    },
+    {
+     "name": "GND",
+     "note": "Power ground."
+    },
+    {
+     "name": "L+",
+     "note": "Left speaker +."
+    },
+    {
+     "name": "L−",
+     "note": "Left speaker −."
+    },
+    {
+     "name": "R−",
+     "note": "Right speaker −."
+    },
+    {
+     "name": "R+",
+     "note": "Right speaker +."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A tiny 3W + 3W amplifier for two speakers.",
+   "supplierCode": "",
+   "uses": [
+    "Small stereo speakers",
+    "Adding sound to a project"
+   ],
+   "value": "PAM8403"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "audio:inmp441",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "5V power"
+   ],
+   "name": "I²S microphone (INMP441)",
+   "notes": "Sends clean digital audio over I²S, so there's no noisy analog wiring.",
+   "partNumber": "INMP441",
+   "pins": [
+    {
+     "name": "L/R",
+     "note": "Channel: GND for left."
+    },
+    {
+     "name": "WS",
+     "note": "Word select."
+    },
+    {
+     "name": "SCK",
+     "note": "Clock."
+    },
+    {
+     "name": "SD",
+     "note": "Audio data out."
+    },
+    {
+     "name": "VDD",
+     "note": "Power, 3.3V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "A digital microphone for ESP32 projects.",
+   "supplierCode": "",
+   "uses": [
+    "Voice recording",
+    "Sound-reactive lights"
+   ],
+   "value": "INMP441"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "audio:electret",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "No bias resistor",
+    "Wiring it backwards"
+   ],
+   "name": "Electret microphone",
+   "notes": "Needs a resistor to power it (2.2kΩ to +) and a capacitor to pass the sound on to an amplifier.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "+",
+     "note": "Signal and power, through 2.2kΩ to +."
+    },
+    {
+     "name": "−",
+     "note": "Ground (joined to the case)."
+    }
+   ],
+   "pitch": 2,
+   "polarity": "The − pin connects to the metal case.",
+   "prefix": "MK",
+   "rowGap": 3,
+   "summary": "A tiny microphone capsule.",
+   "supplierCode": "",
+   "uses": [
+    "Microphone preamps"
+   ],
+   "value": "9.7mm"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "audio:piezo",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "As a knock sensor, missing a 1MΩ resistor across it to protect the input"
+   ],
+   "name": "Piezo disc",
+   "notes": "Bends when voltage changes, making sound; and makes voltage when tapped, so it can sense knocks.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "+",
+     "note": "The centre (white ceramic)."
+    },
+    {
+     "name": "−",
+     "note": "The brass edge."
+    }
+   ],
+   "pitch": 3,
+   "prefix": "BZ",
+   "rowGap": 3,
+   "summary": "A thin disc that clicks, beeps, or senses knocks.",
+   "supplierCode": "",
+   "uses": [
+    "Knock sensors",
+    "Simple tones from a microcontroller pin"
+   ],
+   "value": ""
+  }
+ ],
+ "summary": "Amplifiers, an MP3 player module, microphones and speakers for projects that make or hear sound.",
+ "version": 1
+}

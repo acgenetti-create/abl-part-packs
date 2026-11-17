@@ -1,0 +1,186 @@
+{
+ "format": 1,
+ "icon": "clock",
+ "id": "timing",
+ "name": "Timing & protection",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "timing:osc14",
+   "layout": "chip",
+   "maker": "",
+   "mistakes": [
+    "Misreading the pin positions: they're the four corners of a 14-pin chip"
+   ],
+   "name": "Crystal oscillator (full can)",
+   "notes": "Unlike a bare crystal, it needs no capacitors: give it power and it outputs a clock signal.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "NC",
+     "note": "Pin 1. Not connected (or enable on some)."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "OUT",
+     "note": "Pin 8. Clock out."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, usually 5V."
+    }
+   ],
+   "pitch": 6,
+   "polarity": "The sharp corner (with a dot) is pin 1.",
+   "prefix": "Y",
+   "rowGap": 3,
+   "summary": "A complete clock source: power in, square wave out.",
+   "supplierCode": "",
+   "uses": [
+    "Clocks for logic and microcontrollers"
+   ],
+   "value": "16MHz"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "timing:crystal32k",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Long traces or heat damage when soldering"
+   ],
+   "name": "Watch crystal (32.768kHz)",
+   "notes": "32,768 halves 15 times to exactly one second, so it's perfect for clocks.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "One side."
+    },
+    {
+     "name": "2",
+     "note": "Other side."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "Y",
+   "rowGap": 3,
+   "summary": "The crystal in every watch.",
+   "supplierCode": "",
+   "uses": [
+    "Real-time clocks"
+   ],
+   "value": "32.768kHz"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "timing:tvs",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Choosing one that clamps below your normal voltage"
+   ],
+   "name": "TVS diode",
+   "notes": "Does nothing in normal use, then clamps sudden spikes (from static, motors or long wires) before they reach your parts.",
+   "partNumber": "P6KE6.8A",
+   "pins": [
+    {
+     "name": "A",
+     "note": "Anode, to ground."
+    },
+    {
+     "name": "K",
+     "note": "Cathode, the stripe, to the line being protected."
+    }
+   ],
+   "pitch": 4,
+   "polarity": "The stripe marks the cathode on one-way TVS diodes.",
+   "prefix": "D",
+   "rowGap": 3,
+   "summary": "Absorbs voltage spikes to protect a circuit.",
+   "supplierCode": "",
+   "uses": [
+    "Protecting inputs on long wires",
+    "Car power"
+   ],
+   "value": "SMBJ5.0A"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "timing:ferrite",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Expecting it to filter low-frequency hum"
+   ],
+   "name": "Ferrite bead",
+   "notes": "Lets DC and low frequencies through but soaks up fast noise.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "One end."
+    },
+    {
+     "name": "2",
+     "note": "Other end."
+    }
+   ],
+   "pitch": 3,
+   "prefix": "FB",
+   "rowGap": 3,
+   "summary": "Blocks high-frequency noise on a wire.",
+   "supplierCode": "",
+   "uses": [
+    "Keeping motor or Wi-Fi noise off a sensor's power"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "timing:mov",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Using it on mains without a fuse and proper enclosure"
+   ],
+   "name": "Varistor",
+   "notes": "A part that conducts only above its rated voltage, absorbing surges.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "One side."
+    },
+    {
+     "name": "2",
+     "note": "Other side."
+    }
+   ],
+   "pitch": 3,
+   "prefix": "RV",
+   "rowGap": 3,
+   "summary": "Clamps large voltage surges.",
+   "supplierCode": "",
+   "uses": [
+    "Surge protection on low-voltage DC inputs"
+   ],
+   "value": "14V"
+  }
+ ],
+ "summary": "Clock oscillators, crystals, protection diodes and noise filters.",
+ "version": 1
+}

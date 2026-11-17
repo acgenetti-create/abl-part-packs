@@ -1,0 +1,324 @@
+{
+ "format": 1,
+ "icon": "bolt.batteryblock",
+ "id": "power",
+ "name": "Power",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "power:tp4056",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Using the version without protection with an unprotected cell",
+    "Charging cells in parallel from one module without matching them"
+   ],
+   "name": "Lithium charger module (TP4056)",
+   "notes": "The TP4056 charges a lithium cell safely at up to 1A and stops when it's full. Versions with protection also cut off the battery if it runs too low or is shorted.",
+   "partNumber": "TP4056",
+   "pins": [
+    {
+     "name": "IN+",
+     "note": "5V in (also via its USB socket)."
+    },
+    {
+     "name": "IN−",
+     "note": "Ground in."
+    },
+    {
+     "name": "B+",
+     "note": "Battery +."
+    },
+    {
+     "name": "B−",
+     "note": "Battery −."
+    },
+    {
+     "name": "OUT+",
+     "note": "Output + to your circuit (protected versions)."
+    },
+    {
+     "name": "OUT−",
+     "note": "Output − to your circuit."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "Battery + goes to B+. A reversed cell can destroy the module.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Charges a single 3.7V lithium cell from USB.",
+   "supplierCode": "",
+   "uses": [
+    "Rechargeable USB gadgets"
+   ],
+   "value": "TP4056"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Use protected cells, or a charger module with protection.",
+   "datasheet": "",
+   "id": "power:18650-holder",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Charging lithium cells without a proper charger",
+    "Using cells without protection in a project that can short"
+   ],
+   "name": "18650 battery holder",
+   "notes": "A clip for the common 18650 rechargeable lithium cell (3.7V nominal, 4.2V full).",
+   "partNumber": "Keystone 1042",
+   "pins": [
+    {
+     "name": "+",
+     "note": "Positive end."
+    },
+    {
+     "name": "−",
+     "note": "Negative end (spring)."
+    }
+   ],
+   "pitch": 30,
+   "polarity": "The spring side is −.",
+   "prefix": "BT",
+   "rowGap": 3,
+   "summary": "Holds one 18650 lithium cell.",
+   "supplierCode": "",
+   "uses": [
+    "Portable projects needing a lot of power"
+   ],
+   "value": "3.7V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "power:aa2-holder",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Expecting 5V parts to run on 3V"
+   ],
+   "name": "2 × AA battery holder",
+   "notes": "Two AA cells in series give about 3V (2.4V for rechargeables).",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "+",
+     "note": "Positive lead, usually red."
+    },
+    {
+     "name": "−",
+     "note": "Negative lead, usually black."
+    }
+   ],
+   "pitch": 3,
+   "polarity": "Red is +.",
+   "prefix": "BT",
+   "rowGap": 3,
+   "summary": "Holds two AA cells for 3V.",
+   "supplierCode": "",
+   "uses": [
+    "Low-power 3V projects",
+    "LED badges and toys"
+   ],
+   "value": "3V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Add 0.33µF on the input and 0.1µF on the output.",
+   "datasheet": "",
+   "id": "power:lm7812",
+   "layout": "row",
+   "maker": "STMicroelectronics",
+   "mistakes": [
+    "Too little input voltage",
+    "No heatsink when dropping a lot of voltage"
+   ],
+   "name": "12V regulator (7812)",
+   "notes": "Like the 7805 but for 12V. It needs at least about 14.5V in, and turns the extra voltage into heat.",
+   "partNumber": "L7812CV",
+   "pins": [
+    {
+     "name": "IN",
+     "note": "Input, 14.5–35V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "OUT",
+     "note": "Steady 12V out."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Gives a steady 12V from 15–35V.",
+   "supplierCode": "",
+   "uses": [
+    "12V fans and relays from a 24V supply"
+   ],
+   "value": "12V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Add 2.2µF on the input and 1µF on the output.",
+   "datasheet": "",
+   "id": "power:lm7905",
+   "layout": "row",
+   "maker": "STMicroelectronics",
+   "mistakes": [
+    "Assuming it has the same pin order as a 7805"
+   ],
+   "name": "Negative 5V regulator (7905)",
+   "notes": "For circuits that need a negative supply. Its pin order differs from the 7805.",
+   "partNumber": "L7905CV",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Pin 1. Ground."
+    },
+    {
+     "name": "IN",
+     "note": "Pin 2. Negative input, −7 to −35V."
+    },
+    {
+     "name": "OUT",
+     "note": "Pin 3. Steady −5V out."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Gives a steady −5V for op-amp circuits.",
+   "supplierCode": "",
+   "uses": [
+    "Split ±5V supplies for audio and op-amps"
+   ],
+   "value": "-5V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "power:mp1584",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Connecting before setting the output with a meter"
+   ],
+   "name": "Mini buck module (MP1584)",
+   "notes": "A switching regulator that steps a higher voltage down with little heat. Set the output with its trimmer before connecting anything.",
+   "partNumber": "MP1584EN",
+   "pins": [
+    {
+     "name": "IN+",
+     "note": "Input +, 4.5–28V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground (shared)."
+    },
+    {
+     "name": "OUT+",
+     "note": "Output +."
+    },
+    {
+     "name": "GND2",
+     "note": "Ground (shared)."
+    }
+   ],
+   "pitch": 2,
+   "prefix": "PS",
+   "rowGap": 3,
+   "summary": "A tiny, efficient step-down module, up to 3A.",
+   "supplierCode": "",
+   "uses": [
+    "5V from a 12V car or solar battery"
+   ],
+   "value": "5V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "power:xl6009",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Asking for more output current than the input can supply"
+   ],
+   "name": "Boost module (XL6009)",
+   "notes": "A switching boost converter that raises a lower voltage. Its input current is higher than its output current.",
+   "partNumber": "XL6009",
+   "pins": [
+    {
+     "name": "IN+",
+     "note": "Input +, 3–32V."
+    },
+    {
+     "name": "IN−",
+     "note": "Input −."
+    },
+    {
+     "name": "OUT+",
+     "note": "Output +."
+    },
+    {
+     "name": "OUT−",
+     "note": "Output −."
+    }
+   ],
+   "pitch": 2,
+   "prefix": "PS",
+   "rowGap": 3,
+   "summary": "Steps a voltage up, to as much as 35V.",
+   "supplierCode": "",
+   "uses": [
+    "12V from a USB power bank",
+    "Higher voltage for LED strings"
+   ],
+   "value": "12V"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "power:1n5408",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Fitting it backwards"
+   ],
+   "name": "3A rectifier diode (1N5408)",
+   "notes": "Lets current through one way only, at up to 3A. Thicker legs need bigger holes.",
+   "partNumber": "1N5408",
+   "pins": [
+    {
+     "name": "A",
+     "note": "Anode."
+    },
+    {
+     "name": "K",
+     "note": "Cathode, the stripe."
+    }
+   ],
+   "pitch": 5,
+   "polarity": "The stripe marks the cathode (K).",
+   "prefix": "D",
+   "rowGap": 3,
+   "summary": "A diode for higher currents than the 1N4007.",
+   "supplierCode": "",
+   "uses": [
+    "Reverse-battery protection on motors and LED strips",
+    "Flyback diodes for big relays and solenoids"
+   ],
+   "value": "1N5408"
+  }
+ ],
+ "summary": "Battery holders, a lithium charger, regulators and power modules for running projects off batteries and adapters.",
+ "version": 1
+}

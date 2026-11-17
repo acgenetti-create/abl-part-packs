@@ -1,0 +1,423 @@
+{
+ "format": 1,
+ "icon": "sensor",
+ "id": "sensors",
+ "name": "Sensors",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:bme280",
+   "layout": "row",
+   "maker": "Bosch",
+   "mistakes": [
+    "Buying a BMP280 (no humidity) by mistake",
+    "5V on a 3.3V-only board"
+   ],
+   "name": "Weather sensor (BME280)",
+   "notes": "A precise sensor on a small board that talks over I²C. Air pressure also gives altitude.",
+   "partNumber": "BME280",
+   "pins": [
+    {
+     "name": "VIN",
+     "note": "Power, 3.3V (some boards accept 5V)."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "SCL",
+     "note": "I²C clock."
+    },
+    {
+     "name": "SDA",
+     "note": "I²C data."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "Measures temperature, humidity and air pressure.",
+   "supplierCode": "",
+   "uses": [
+    "Weather stations",
+    "Room monitors"
+   ],
+   "value": "BME280"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:bh1750",
+   "layout": "row",
+   "maker": "ROHM",
+   "mistakes": [
+    "Covering the sensor window"
+   ],
+   "name": "Light meter (BH1750)",
+   "notes": "Gives a calibrated light reading over I²C, from darkness to bright sun.",
+   "partNumber": "BH1750FVI",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 3–5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "SCL",
+     "note": "I²C clock."
+    },
+    {
+     "name": "SDA",
+     "note": "I²C data."
+    },
+    {
+     "name": "ADDR",
+     "note": "Address select: GND for 0x23."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "Measures light level in lux.",
+   "supplierCode": "",
+   "uses": [
+    "Automatic lights",
+    "Plant light monitors"
+   ],
+   "value": "BH1750"
+  },
+  {
+   "buyLink": "",
+   "choosing": "DHT22 is more accurate for a little more money.",
+   "datasheet": "",
+   "id": "sensors:dht11",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Reading it more than once a second"
+   ],
+   "name": "Temperature & humidity (DHT11)",
+   "notes": "Like the DHT22 but less accurate and slower. Reads over one data wire.",
+   "partNumber": "DHT11",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 3.3–5V."
+    },
+    {
+     "name": "DATA",
+     "note": "Data, with a 10kΩ pull-up."
+    },
+    {
+     "name": "NC",
+     "note": "Not connected."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "A cheap temperature and humidity sensor.",
+   "supplierCode": "",
+   "uses": [
+    "Simple indoor monitors"
+   ],
+   "value": "DHT11"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:vl53l0x",
+   "layout": "row",
+   "maker": "STMicroelectronics",
+   "mistakes": [
+    "Leaving the protective film on"
+   ],
+   "name": "Laser distance sensor (VL53L0X)",
+   "notes": "A time-of-flight sensor that times a pulse of invisible laser light. Small and fast, and not fooled by soft materials like an ultrasonic sensor is.",
+   "partNumber": "VL53L0X",
+   "pins": [
+    {
+     "name": "VIN",
+     "note": "Power, 2.6–5V (with regulator)."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "SCL",
+     "note": "I²C clock."
+    },
+    {
+     "name": "SDA",
+     "note": "I²C data."
+    },
+    {
+     "name": "GPIO1",
+     "note": "Interrupt out, optional."
+    },
+    {
+     "name": "XSHUT",
+     "note": "Shutdown; pull low to turn off."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "Measures distance up to about 2 m with a laser.",
+   "supplierCode": "",
+   "uses": [
+    "Robots",
+    "Hand sensors and counters"
+   ],
+   "value": "VL53L0X"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:hx711",
+   "layout": "twoRows",
+   "maker": "",
+   "mistakes": [
+    "Swapped load cell wires (the reading goes the wrong way)"
+   ],
+   "name": "Load cell amplifier (HX711)",
+   "notes": "Amplifies the tiny signal from a load cell (a bending metal bar with strain gauges) and sends a 24-bit reading to the microcontroller.",
+   "partNumber": "HX711",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "DT",
+     "note": "Data out."
+    },
+    {
+     "name": "SCK",
+     "note": "Clock in."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 2.7–5V."
+    },
+    {
+     "name": "E+",
+     "note": "Load cell red wire (excitation +)."
+    },
+    {
+     "name": "E−",
+     "note": "Load cell black wire (excitation −)."
+    },
+    {
+     "name": "A−",
+     "note": "Load cell white wire (signal −)."
+    },
+    {
+     "name": "A+",
+     "note": "Load cell green wire (signal +)."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 6,
+   "summary": "Reads a load cell, to make a scale.",
+   "supplierCode": "",
+   "uses": [
+    "Kitchen and luggage scales",
+    "Measuring force"
+   ],
+   "value": "HX711"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:ina219",
+   "layout": "row",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Over 3.2A on the standard board",
+    "Over 26V"
+   ],
+   "name": "Current & voltage sensor (INA219)",
+   "notes": "Measures the current through a small built-in resistor on the high side, and the voltage there, up to 26V.",
+   "partNumber": "INA219",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 3–5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "SCL",
+     "note": "I²C clock."
+    },
+    {
+     "name": "SDA",
+     "note": "I²C data."
+    },
+    {
+     "name": "VIN+",
+     "note": "From the supply."
+    },
+    {
+     "name": "VIN−",
+     "note": "To the load."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "Measures current, voltage and power over I²C.",
+   "supplierCode": "",
+   "uses": [
+    "Battery and solar monitors",
+    "Measuring what a device uses"
+   ],
+   "value": "INA219"
+  },
+  {
+   "buyLink": "",
+   "choosing": "The newer MAX31855 is more precise.",
+   "datasheet": "",
+   "id": "sensors:max6675",
+   "layout": "row",
+   "maker": "Analog Devices",
+   "mistakes": [
+    "Reversing the thermocouple wires"
+   ],
+   "name": "Thermocouple reader (MAX6675)",
+   "notes": "Thermocouples measure very high temperatures. This board turns the thermocouple's tiny voltage into a reading over SPI.",
+   "partNumber": "MAX6675",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 3–5V."
+    },
+    {
+     "name": "SCK",
+     "note": "SPI clock."
+    },
+    {
+     "name": "CS",
+     "note": "Chip select."
+    },
+    {
+     "name": "SO",
+     "note": "Data out."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Reads a K-type thermocouple, up to 1000°C.",
+   "supplierCode": "",
+   "uses": [
+    "Kilns, smokers and 3D-printer hot ends"
+   ],
+   "value": "MAX6675"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:ttp223",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Touching it at power-on, which calibrates it wrong"
+   ],
+   "name": "Touch button (TTP223)",
+   "notes": "A capacitive sensor that switches its output when a finger is near the pad, even through thin plastic.",
+   "partNumber": "TTP223",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "IO",
+     "note": "Output: high while touched (by default)."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 2–5.5V."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "SW",
+   "rowGap": 3,
+   "summary": "A button you touch instead of press.",
+   "supplierCode": "",
+   "uses": [
+    "Hidden or waterproof buttons"
+   ],
+   "value": "TTP223"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "sensors:ky038",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Expecting to record audio from it"
+   ],
+   "name": "Sound sensor module",
+   "notes": "A microphone and comparator on a board: the analog pin follows the sound; the digital pin switches when it's louder than the trimmer setting.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "AO",
+     "note": "Analog sound level."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 3.3–5V."
+    },
+    {
+     "name": "DO",
+     "note": "Digital: switches at the set point."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "S",
+   "rowGap": 3,
+   "summary": "Detects sound level, with a set-point output.",
+   "supplierCode": "",
+   "uses": [
+    "Clap switches",
+    "Noise alarms"
+   ],
+   "value": "KY-038"
+  }
+ ],
+ "summary": "Weather, light, distance, weight, current, temperature and touch sensors, mostly as easy breakout modules.",
+ "version": 1
+}

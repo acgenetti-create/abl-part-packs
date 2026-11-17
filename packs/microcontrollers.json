@@ -1,0 +1,630 @@
+{
+ "format": 1,
+ "icon": "cpu",
+ "id": "microcontrollers",
+ "name": "Microcontrollers",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pico W adds Wi-Fi and has the same pins. Rows are 0.7 in apart.",
+   "datasheet": "",
+   "id": "microcontrollers:pico",
+   "layout": "chip",
+   "maker": "Raspberry Pi",
+   "mistakes": [
+    "Feeding 5V into a GP pin",
+    "Drawing more than a few mA from a pin without a transistor"
+   ],
+   "name": "Raspberry Pi Pico",
+   "notes": "The Pico runs code you write in MicroPython, C or the Arduino tools. Its pins work at 3.3V; three of them can read analog voltages. Power it from USB or 1.8–5.5V on VSYS.",
+   "partNumber": "SC0915",
+   "pins": [
+    {
+     "name": "GP0",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP1",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "GP2",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP3",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP4",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP5",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND2",
+     "note": "Ground."
+    },
+    {
+     "name": "GP6",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP7",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP8",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP9",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND3",
+     "note": "Ground."
+    },
+    {
+     "name": "GP10",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP11",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP12",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP13",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND4",
+     "note": "Ground."
+    },
+    {
+     "name": "GP14",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP15",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP16",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP17",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND5",
+     "note": "Ground."
+    },
+    {
+     "name": "GP18",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP19",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP20",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GP21",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND6",
+     "note": "Ground."
+    },
+    {
+     "name": "GP22",
+     "note": "General-purpose pin: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "RUN",
+     "note": "Pull low to reset."
+    },
+    {
+     "name": "GP26",
+     "note": "General-purpose pin, also analog input (ADC); 3.3V only."
+    },
+    {
+     "name": "GP27",
+     "note": "General-purpose pin, also analog input (ADC); 3.3V only."
+    },
+    {
+     "name": "AGND",
+     "note": "Analog ground."
+    },
+    {
+     "name": "GP28",
+     "note": "General-purpose pin, also analog input (ADC); 3.3V only."
+    },
+    {
+     "name": "ADC_VREF",
+     "note": "Analog reference."
+    },
+    {
+     "name": "3V3",
+     "note": "3.3V out, up to about 300 mA."
+    },
+    {
+     "name": "3V3_EN",
+     "note": "Pull low to turn off the 3.3V supply."
+    },
+    {
+     "name": "GND7",
+     "note": "Ground."
+    },
+    {
+     "name": "VSYS",
+     "note": "Main power in, 1.8–5.5V."
+    },
+    {
+     "name": "VBUS",
+     "note": "5V from USB."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "Pin 1 (GP0) is next to the USB socket, marked with a square pad.",
+   "prefix": "U",
+   "rowGap": 7,
+   "summary": "A fast, cheap microcontroller board with 26 usable pins.",
+   "supplierCode": "",
+   "uses": [
+    "Projects that need speed or many pins",
+    "LED strips and displays",
+    "USB gadgets like keyboards"
+   ],
+   "value": "Pico"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board. Row spacing differs too (0.9–1.0 in); measure yours.",
+   "datasheet": "",
+   "id": "microcontrollers:esp32-devkit",
+   "layout": "twoRows",
+   "maker": "Espressif",
+   "mistakes": [
+    "5V into a GPIO pin",
+    "Using GPIO 34–39 as outputs (they're inputs only)",
+    "Using GPIO 6–11, which run the flash memory"
+   ],
+   "name": "ESP32 DevKit (30-pin)",
+   "notes": "The ESP32 has Wi-Fi and Bluetooth built in, plenty of speed and memory, and many pins that can read analog voltages or make PWM. Its pins are 3.3V.",
+   "partNumber": "ESP32-WROOM-32",
+   "pins": [
+    {
+     "name": "EN",
+     "note": "Reset (enable). Pulled up on the board."
+    },
+    {
+     "name": "VP",
+     "note": "GPIO36, input only, analog."
+    },
+    {
+     "name": "VN",
+     "note": "GPIO39, input only, analog."
+    },
+    {
+     "name": "D34",
+     "note": "GPIO34, input only, analog."
+    },
+    {
+     "name": "D35",
+     "note": "GPIO35, input only, analog."
+    },
+    {
+     "name": "D32",
+     "note": "GPIO32: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D33",
+     "note": "GPIO33: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D25",
+     "note": "GPIO25: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D26",
+     "note": "GPIO26: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D27",
+     "note": "GPIO27: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D14",
+     "note": "GPIO14: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D12",
+     "note": "GPIO12. Must be low at start-up; avoid pulling it high."
+    },
+    {
+     "name": "D13",
+     "note": "GPIO13: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VIN",
+     "note": "5V in (or from USB)."
+    },
+    {
+     "name": "D23",
+     "note": "GPIO23: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D22",
+     "note": "GPIO22, I²C SCL by default."
+    },
+    {
+     "name": "TX0",
+     "note": "Serial TX to the USB chip."
+    },
+    {
+     "name": "RX0",
+     "note": "Serial RX from the USB chip."
+    },
+    {
+     "name": "D21",
+     "note": "GPIO21, I²C SDA by default."
+    },
+    {
+     "name": "D19",
+     "note": "GPIO19: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D18",
+     "note": "GPIO18: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D5",
+     "note": "GPIO5: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "TX2",
+     "note": "GPIO17, serial 2 TX."
+    },
+    {
+     "name": "RX2",
+     "note": "GPIO16, serial 2 RX."
+    },
+    {
+     "name": "D4",
+     "note": "GPIO4: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "D2",
+     "note": "GPIO2, the onboard LED on many boards."
+    },
+    {
+     "name": "D15",
+     "note": "GPIO15: digital in/out, PWM; 3.3V only."
+    },
+    {
+     "name": "GND2",
+     "note": "Ground."
+    },
+    {
+     "name": "3V3",
+     "note": "3.3V out from the board's regulator."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 10,
+   "summary": "A microcontroller board with Wi-Fi and Bluetooth.",
+   "supplierCode": "",
+   "uses": [
+    "Wi-Fi sensors and switches",
+    "Bluetooth remotes",
+    "Home automation"
+   ],
+   "value": "ESP32 DevKit V1"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Add a 3.3V regulator and a 100µF capacitor nearby.",
+   "datasheet": "",
+   "id": "microcontrollers:esp01",
+   "layout": "twoRows",
+   "maker": "Ai-Thinker",
+   "mistakes": [
+    "Powering it from an Arduino's 3.3V pin, which can't supply enough current",
+    "5V on RX"
+   ],
+   "name": "ESP-01 Wi-Fi module",
+   "notes": "The ESP-01 is an ESP8266 chip with Wi-Fi on a small board. It can run its own code or add Wi-Fi to an Arduino over serial. It needs a solid 3.3V supply.",
+   "partNumber": "ESP-01",
+   "pins": [
+    {
+     "name": "TX",
+     "note": "Serial out (GPIO1)."
+    },
+    {
+     "name": "EN",
+     "note": "Enable; pull to 3.3V."
+    },
+    {
+     "name": "RST",
+     "note": "Reset; pull to 3.3V."
+    },
+    {
+     "name": "VCC",
+     "note": "3.3V only, up to 300 mA."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "GPIO2",
+     "note": "Spare pin; must be high at start-up."
+    },
+    {
+     "name": "GPIO0",
+     "note": "Low at start-up to load new code."
+    },
+    {
+     "name": "RX",
+     "note": "Serial in (GPIO3). 3.3V only."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 1,
+   "summary": "A tiny Wi-Fi board with two spare pins.",
+   "supplierCode": "",
+   "uses": [
+    "Adding Wi-Fi to an Arduino",
+    "Tiny Wi-Fi switches"
+   ],
+   "value": "ESP-01"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Buy one with the Arduino bootloader already loaded, or load it with an Arduino as ISP.",
+   "datasheet": "",
+   "id": "microcontrollers:atmega328p",
+   "layout": "chip",
+   "maker": "Microchip",
+   "mistakes": [
+    "Forgetting the 10kΩ pull-up on RESET",
+    "Leaving AVCC unconnected",
+    "No 100nF capacitor between VCC and GND"
+   ],
+   "name": "ATmega328P chip",
+   "notes": "With a 16MHz crystal and a few parts, an ATmega328P runs Arduino code on your own board, using less space and power than a full Arduino.",
+   "partNumber": "ATMEGA328P-PU",
+   "pins": [
+    {
+     "name": "RESET",
+     "note": "Pin 1. Reset; 10kΩ to VCC."
+    },
+    {
+     "name": "PD0",
+     "note": "Arduino D0 (RX)."
+    },
+    {
+     "name": "PD1",
+     "note": "Arduino D1 (TX)."
+    },
+    {
+     "name": "PD2",
+     "note": "Arduino D2."
+    },
+    {
+     "name": "PD3",
+     "note": "Arduino D3."
+    },
+    {
+     "name": "PD4",
+     "note": "Arduino D4."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 7. Power, 1.8–5.5V."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 8. Ground."
+    },
+    {
+     "name": "XTAL1",
+     "note": "Pin 9. Crystal (16MHz) with 22pF to ground."
+    },
+    {
+     "name": "XTAL2",
+     "note": "Pin 10. Crystal's other leg, with 22pF to ground."
+    },
+    {
+     "name": "PD5",
+     "note": "Arduino D5."
+    },
+    {
+     "name": "PD6",
+     "note": "Arduino D6."
+    },
+    {
+     "name": "PD7",
+     "note": "Arduino D7."
+    },
+    {
+     "name": "PB0",
+     "note": "Arduino D8."
+    },
+    {
+     "name": "PB1",
+     "note": "Arduino D9."
+    },
+    {
+     "name": "PB2",
+     "note": "Arduino D10."
+    },
+    {
+     "name": "PB3",
+     "note": "Arduino D11 (MOSI)."
+    },
+    {
+     "name": "PB4",
+     "note": "Arduino D12 (MISO)."
+    },
+    {
+     "name": "PB5",
+     "note": "Arduino D13 (SCK)."
+    },
+    {
+     "name": "AVCC",
+     "note": "Pin 20. Analog power; join to VCC."
+    },
+    {
+     "name": "AREF",
+     "note": "Pin 21. Analog reference; 100nF to ground."
+    },
+    {
+     "name": "GND2",
+     "note": "Pin 22. Ground."
+    },
+    {
+     "name": "PC0",
+     "note": "Arduino A0 (analog in)."
+    },
+    {
+     "name": "PC1",
+     "note": "Arduino A1 (analog in)."
+    },
+    {
+     "name": "PC2",
+     "note": "Arduino A2 (analog in)."
+    },
+    {
+     "name": "PC3",
+     "note": "Arduino A3 (analog in)."
+    },
+    {
+     "name": "PC4",
+     "note": "Arduino A4 (analog in)."
+    },
+    {
+     "name": "PC5",
+     "note": "Arduino A5 (analog in)."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "The chip inside an Arduino Uno, on its own.",
+   "supplierCode": "",
+   "uses": [
+    "Making a finished project from an Arduino prototype",
+    "Low-power battery projects"
+   ],
+   "value": "ATmega328P-PU"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Needs a programmer to load code.",
+   "datasheet": "",
+   "id": "microcontrollers:attiny84",
+   "layout": "chip",
+   "maker": "Microchip",
+   "mistakes": [
+    "No 100nF capacitor across power"
+   ],
+   "name": "ATtiny84 chip",
+   "notes": "The ATtiny84 has 11 usable pins and runs Arduino code. It's a step up from the 8-pin ATtiny85 when you need a few more pins.",
+   "partNumber": "ATTINY84A-PU",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Pin 1. Power, 1.8–5.5V."
+    },
+    {
+     "name": "PB0",
+     "note": "Pin 2. I/O."
+    },
+    {
+     "name": "PB1",
+     "note": "Pin 3. I/O."
+    },
+    {
+     "name": "PB3",
+     "note": "Pin 4. Reset; 10kΩ to VCC."
+    },
+    {
+     "name": "PB2",
+     "note": "Pin 5. I/O, PWM."
+    },
+    {
+     "name": "PA7",
+     "note": "Pin 6. I/O, analog, PWM."
+    },
+    {
+     "name": "PA6",
+     "note": "Pin 7. I/O, analog, PWM, MOSI."
+    },
+    {
+     "name": "PA5",
+     "note": "Pin 8. I/O, analog, PWM, MISO."
+    },
+    {
+     "name": "PA4",
+     "note": "Pin 9. I/O, analog, SCK."
+    },
+    {
+     "name": "PA3",
+     "note": "Pin 10. I/O, analog."
+    },
+    {
+     "name": "PA2",
+     "note": "Pin 11. I/O, analog."
+    },
+    {
+     "name": "PA1",
+     "note": "Pin 12. I/O, analog."
+    },
+    {
+     "name": "PA0",
+     "note": "Pin 13. I/O, analog."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 14. Ground."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A small 14-pin microcontroller.",
+   "supplierCode": "",
+   "uses": [
+    "Small gadgets that need more pins than an ATtiny85"
+   ],
+   "value": "ATtiny84A"
+  }
+ ],
+ "summary": "Raspberry Pi Pico, ESP32 and ESP-01 boards, a bare ATmega328P chip and an ATtiny, for projects a Nano doesn't fit.",
+ "version": 1
+}

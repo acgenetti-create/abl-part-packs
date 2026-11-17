@@ -1,0 +1,105 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "microcontrollers",
+   "name": "Microcontrollers",
+   "summary": "Raspberry Pi Pico, ESP32 and ESP-01 boards, a bare ATmega328P chip and an ATtiny, for projects a Nano doesn't fit.",
+   "icon": "cpu",
+   "version": 1,
+   "parts": 5,
+   "file": "packs/microcontrollers.json",
+   "sha256": "dac10bc104dd724f01c6004c60e564713c6bdd22ebd8d3b6786071a029288a0e"
+  },
+  {
+   "id": "logic",
+   "name": "Logic chips",
+   "summary": "74HC gates, a decoder, a multiplexer, shift and counter chips: building blocks for logic without code.",
+   "icon": "memorychip",
+   "version": 1,
+   "parts": 10,
+   "file": "packs/logic.json",
+   "sha256": "3bdf1cea4b7ac5ee31a280973db1cd92c685c9c3f1f9c0577232316db37ce6c9"
+  },
+  {
+   "id": "power",
+   "name": "Power",
+   "summary": "Battery holders, a lithium charger, regulators and power modules for running projects off batteries and adapters.",
+   "icon": "bolt.batteryblock",
+   "version": 1,
+   "parts": 8,
+   "file": "packs/power.json",
+   "sha256": "5b9e2a2a4a8adf79326441b2dbf9a2e0a0e6928426498145d0a632317bc06c82"
+  },
+  {
+   "id": "sensors",
+   "name": "Sensors",
+   "summary": "Weather, light, distance, weight, current, temperature and touch sensors, mostly as easy breakout modules.",
+   "icon": "sensor",
+   "version": 1,
+   "parts": 9,
+   "file": "packs/sensors.json",
+   "sha256": "07e4b980865631845670a99d1d0c30a253fc92b0a4c13c0c4a66d88befe0f846"
+  },
+  {
+   "id": "displays",
+   "name": "Displays & LEDs",
+   "summary": "Number displays, LED matrices, small screens and LED bar graphs.",
+   "icon": "display",
+   "version": 1,
+   "parts": 6,
+   "file": "packs/displays.json",
+   "sha256": "6d3a777c556603a951473d7598f8a50b88decabb0de5c2487fb9e8e5e4c0cb8e"
+  },
+  {
+   "id": "motors",
+   "name": "Motors & motion",
+   "summary": "Motor driver boards, stepper drivers and relay modules for wheels, arms, pumps and fans.",
+   "icon": "fan",
+   "version": 1,
+   "parts": 6,
+   "file": "packs/motors.json",
+   "sha256": "9d550e89b288a8fc437be7962500ef212676faafd3f097949375ffd0c077ed57"
+  },
+  {
+   "id": "audio",
+   "name": "Audio",
+   "summary": "Amplifiers, an MP3 player module, microphones and speakers for projects that make or hear sound.",
+   "icon": "speaker.wave.2",
+   "version": 1,
+   "parts": 6,
+   "file": "packs/audio.json",
+   "sha256": "92fdad17a702ec8a19e6a1191359571319d6abf50062960e531225c289a9ff90"
+  },
+  {
+   "id": "radio",
+   "name": "Radio & communication",
+   "summary": "Wireless links, RFID, and wired buses like RS-485 and CAN.",
+   "icon": "antenna.radiowaves.left.and.right",
+   "version": 1,
+   "parts": 7,
+   "file": "packs/radio.json",
+   "sha256": "f78e5077ae176471a6a5db11886f5d0b83b3308d98d4e06ce26465cf9b95b9a6"
+  },
+  {
+   "id": "connectors",
+   "name": "Connectors",
+   "summary": "Programming headers, plug-in connectors and terminal blocks for wiring boards together.",
+   "icon": "cable.connector",
+   "version": 1,
+   "parts": 7,
+   "file": "packs/connectors.json",
+   "sha256": "d8886d1bcd4a7c003fe7df6d4b3f1d104db64dc30545bc71f1961a500d4434b0"
+  },
+  {
+   "id": "timing",
+   "name": "Timing & protection",
+   "summary": "Clock oscillators, crystals, protection diodes and noise filters.",
+   "icon": "clock",
+   "version": 1,
+   "parts": 5,
+   "file": "packs/timing.json",
+   "sha256": "d9868e26dc8ff883e74e3912797c34ae19ff6ac2fafc42135300782c0e78ca04"
+  }
+ ]
+}

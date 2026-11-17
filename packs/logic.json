@@ -1,0 +1,874 @@
+{
+ "format": 1,
+ "icon": "memorychip",
+ "id": "logic",
+ "name": "Logic chips",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "74HC parts run on 2–6V. 74HCT parts accept 5V inputs from older logic.",
+   "datasheet": "",
+   "id": "logic:74hc04",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving unused inputs floating; tie them to GND or VCC",
+    "No 100nF capacitor across VCC and GND"
+   ],
+   "name": "Inverters (6 × NOT)",
+   "notes": "Each output (Y) is the opposite of its input (A).",
+   "partNumber": "SN74HC04N",
+   "pins": [
+    {
+     "name": "1A",
+     "note": "Gate 1 input A."
+    },
+    {
+     "name": "1Y",
+     "note": "Gate 1 output."
+    },
+    {
+     "name": "2A",
+     "note": "Gate 2 input A."
+    },
+    {
+     "name": "2Y",
+     "note": "Gate 2 output."
+    },
+    {
+     "name": "3A",
+     "note": "Gate 3 input A."
+    },
+    {
+     "name": "3Y",
+     "note": "Gate 3 output."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "4Y",
+     "note": "Gate 4 output."
+    },
+    {
+     "name": "4A",
+     "note": "Gate 4 input A."
+    },
+    {
+     "name": "5Y",
+     "note": "Gate 5 output."
+    },
+    {
+     "name": "5A",
+     "note": "Gate 5 input A."
+    },
+    {
+     "name": "6Y",
+     "note": "Gate 6 output."
+    },
+    {
+     "name": "6A",
+     "note": "Gate 6 input A."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Six gates that flip high to low and low to high.",
+   "supplierCode": "",
+   "uses": [
+    "Flipping a signal",
+    "Simple oscillators with a resistor and capacitor"
+   ],
+   "value": "SN74HC04N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "74HC parts run on 2–6V. 74HCT parts accept 5V inputs from older logic.",
+   "datasheet": "",
+   "id": "logic:74hc14",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving unused inputs floating; tie them to GND or VCC",
+    "No 100nF capacitor across VCC and GND"
+   ],
+   "name": "Schmitt inverters (6 ×)",
+   "notes": "Like a normal inverter, but it switches at different levels going up and down, so noisy or slow signals give clean edges.",
+   "partNumber": "SN74HC14N",
+   "pins": [
+    {
+     "name": "1A",
+     "note": "Gate 1 input A."
+    },
+    {
+     "name": "1Y",
+     "note": "Gate 1 output."
+    },
+    {
+     "name": "2A",
+     "note": "Gate 2 input A."
+    },
+    {
+     "name": "2Y",
+     "note": "Gate 2 output."
+    },
+    {
+     "name": "3A",
+     "note": "Gate 3 input A."
+    },
+    {
+     "name": "3Y",
+     "note": "Gate 3 output."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "4Y",
+     "note": "Gate 4 output."
+    },
+    {
+     "name": "4A",
+     "note": "Gate 4 input A."
+    },
+    {
+     "name": "5Y",
+     "note": "Gate 5 output."
+    },
+    {
+     "name": "5A",
+     "note": "Gate 5 input A."
+    },
+    {
+     "name": "6Y",
+     "note": "Gate 6 output."
+    },
+    {
+     "name": "6A",
+     "note": "Gate 6 input A."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Inverters that clean up slow or noisy signals.",
+   "supplierCode": "",
+   "uses": [
+    "Debouncing buttons",
+    "Cleaning up sensor signals",
+    "RC oscillators"
+   ],
+   "value": "SN74HC14N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "74HC parts run on 2–6V. 74HCT parts accept 5V inputs from older logic.",
+   "datasheet": "",
+   "id": "logic:74hc08",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving unused inputs floating; tie them to GND or VCC",
+    "No 100nF capacitor across VCC and GND"
+   ],
+   "name": "AND gates (4 ×)",
+   "notes": "Each gate's output (Y) is high when input A and input B are both high.",
+   "partNumber": "SN74HC08N",
+   "pins": [
+    {
+     "name": "1A",
+     "note": "Gate 1 input A."
+    },
+    {
+     "name": "1B",
+     "note": "Gate 1 input B."
+    },
+    {
+     "name": "1Y",
+     "note": "Gate 1 output."
+    },
+    {
+     "name": "2A",
+     "note": "Gate 2 input A."
+    },
+    {
+     "name": "2B",
+     "note": "Gate 2 input B."
+    },
+    {
+     "name": "2Y",
+     "note": "Gate 2 output."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "3Y",
+     "note": "Gate 3 output."
+    },
+    {
+     "name": "3A",
+     "note": "Gate 3 input A."
+    },
+    {
+     "name": "3B",
+     "note": "Gate 3 input B."
+    },
+    {
+     "name": "4Y",
+     "note": "Gate 4 output."
+    },
+    {
+     "name": "4A",
+     "note": "Gate 4 input A."
+    },
+    {
+     "name": "4B",
+     "note": "Gate 4 input B."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Output is high only when both inputs are high.",
+   "supplierCode": "",
+   "uses": [
+    "Enabling a signal only when two conditions are met"
+   ],
+   "value": "SN74HC08N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "74HC parts run on 2–6V. 74HCT parts accept 5V inputs from older logic.",
+   "datasheet": "",
+   "id": "logic:74hc32",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving unused inputs floating; tie them to GND or VCC",
+    "No 100nF capacitor across VCC and GND"
+   ],
+   "name": "OR gates (4 ×)",
+   "notes": "Each gate's output (Y) is high if A or B (or both) is high.",
+   "partNumber": "SN74HC32N",
+   "pins": [
+    {
+     "name": "1A",
+     "note": "Gate 1 input A."
+    },
+    {
+     "name": "1B",
+     "note": "Gate 1 input B."
+    },
+    {
+     "name": "1Y",
+     "note": "Gate 1 output."
+    },
+    {
+     "name": "2A",
+     "note": "Gate 2 input A."
+    },
+    {
+     "name": "2B",
+     "note": "Gate 2 input B."
+    },
+    {
+     "name": "2Y",
+     "note": "Gate 2 output."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "3Y",
+     "note": "Gate 3 output."
+    },
+    {
+     "name": "3A",
+     "note": "Gate 3 input A."
+    },
+    {
+     "name": "3B",
+     "note": "Gate 3 input B."
+    },
+    {
+     "name": "4Y",
+     "note": "Gate 4 output."
+    },
+    {
+     "name": "4A",
+     "note": "Gate 4 input A."
+    },
+    {
+     "name": "4B",
+     "note": "Gate 4 input B."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Output is high when either input is high.",
+   "supplierCode": "",
+   "uses": [
+    "Combining two triggers into one"
+   ],
+   "value": "SN74HC32N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "74HC parts run on 2–6V. 74HCT parts accept 5V inputs from older logic.",
+   "datasheet": "",
+   "id": "logic:74hc86",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving unused inputs floating; tie them to GND or VCC",
+    "No 100nF capacitor across VCC and GND"
+   ],
+   "name": "XOR gates (4 ×)",
+   "notes": "Each gate's output (Y) is high when exactly one of A and B is high.",
+   "partNumber": "SN74HC86N",
+   "pins": [
+    {
+     "name": "1A",
+     "note": "Gate 1 input A."
+    },
+    {
+     "name": "1B",
+     "note": "Gate 1 input B."
+    },
+    {
+     "name": "1Y",
+     "note": "Gate 1 output."
+    },
+    {
+     "name": "2A",
+     "note": "Gate 2 input A."
+    },
+    {
+     "name": "2B",
+     "note": "Gate 2 input B."
+    },
+    {
+     "name": "2Y",
+     "note": "Gate 2 output."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground."
+    },
+    {
+     "name": "3Y",
+     "note": "Gate 3 output."
+    },
+    {
+     "name": "3A",
+     "note": "Gate 3 input A."
+    },
+    {
+     "name": "3B",
+     "note": "Gate 3 input B."
+    },
+    {
+     "name": "4Y",
+     "note": "Gate 4 output."
+    },
+    {
+     "name": "4A",
+     "note": "Gate 4 input A."
+    },
+    {
+     "name": "4B",
+     "note": "Gate 4 input B."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Output is high when the inputs differ.",
+   "supplierCode": "",
+   "uses": [
+    "Comparing two signals",
+    "Controllable inverters"
+   ],
+   "value": "SN74HC86N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "logic:74hc138",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving the enable pins floating"
+   ],
+   "name": "3-to-8 decoder",
+   "notes": "Set A0–A2 to a number from 0 to 7 and that output goes low while the rest stay high (when enabled).",
+   "partNumber": "SN74HC138N",
+   "pins": [
+    {
+     "name": "A0",
+     "note": "Pin 1. Address bit 0."
+    },
+    {
+     "name": "A1",
+     "note": "Pin 2. Address bit 1."
+    },
+    {
+     "name": "A2",
+     "note": "Pin 3. Address bit 2."
+    },
+    {
+     "name": "E1",
+     "note": "Pin 4. Enable, active low: tie to GND."
+    },
+    {
+     "name": "E2",
+     "note": "Pin 5. Enable, active low: tie to GND."
+    },
+    {
+     "name": "E3",
+     "note": "Pin 6. Enable, active high: tie to VCC."
+    },
+    {
+     "name": "Y7",
+     "note": "Pin 7. Output 7 (low when selected)."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 8. Ground."
+    },
+    {
+     "name": "Y6",
+     "note": "Pin 9. Output 6."
+    },
+    {
+     "name": "Y5",
+     "note": "Pin 10. Output 5."
+    },
+    {
+     "name": "Y4",
+     "note": "Pin 11. Output 4."
+    },
+    {
+     "name": "Y3",
+     "note": "Pin 12. Output 3."
+    },
+    {
+     "name": "Y2",
+     "note": "Pin 13. Output 2."
+    },
+    {
+     "name": "Y1",
+     "note": "Pin 14. Output 1."
+    },
+    {
+     "name": "Y0",
+     "note": "Pin 15. Output 0."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 16. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Turns a 3-bit number into one of 8 outputs.",
+   "supplierCode": "",
+   "uses": [
+    "Choosing one of 8 chips or LEDs with 3 pins"
+   ],
+   "value": "74HC138"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "logic:74hc4051",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Signals outside GND–VCC",
+    "Leaving E floating"
+   ],
+   "name": "8-channel analog multiplexer",
+   "notes": "Like a rotary switch you set electronically: S0–S2 choose which Y pin joins Z. Signals pass in both directions, analog or digital.",
+   "partNumber": "CD74HC4051E",
+   "pins": [
+    {
+     "name": "Y4",
+     "note": "Pin 1. Channel 4."
+    },
+    {
+     "name": "Y6",
+     "note": "Pin 2. Channel 6."
+    },
+    {
+     "name": "Z",
+     "note": "Pin 3. Common in/out, to the microcontroller."
+    },
+    {
+     "name": "Y7",
+     "note": "Pin 4. Channel 7."
+    },
+    {
+     "name": "Y5",
+     "note": "Pin 5. Channel 5."
+    },
+    {
+     "name": "E",
+     "note": "Pin 6. Enable, active low: tie to GND."
+    },
+    {
+     "name": "VEE",
+     "note": "Pin 7. Negative supply: tie to GND for normal use."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 8. Ground."
+    },
+    {
+     "name": "S2",
+     "note": "Pin 9. Select bit 2."
+    },
+    {
+     "name": "S1",
+     "note": "Pin 10. Select bit 1."
+    },
+    {
+     "name": "S0",
+     "note": "Pin 11. Select bit 0."
+    },
+    {
+     "name": "Y3",
+     "note": "Pin 12. Channel 3."
+    },
+    {
+     "name": "Y0",
+     "note": "Pin 13. Channel 0."
+    },
+    {
+     "name": "Y1",
+     "note": "Pin 14. Channel 1."
+    },
+    {
+     "name": "Y2",
+     "note": "Pin 15. Channel 2."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 16. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Connects one pin to any of 8, chosen by 3 select pins.",
+   "supplierCode": "",
+   "uses": [
+    "Reading 8 sensors or knobs with one analog pin"
+   ],
+   "value": "74HC4051"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "logic:74hc165",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Floating inputs: use pull-up or pull-down resistors"
+   ],
+   "name": "Parallel-in shift register",
+   "notes": "Load all 8 inputs at once with PL, then clock them out one by one on Q7. Chips can be chained for more inputs.",
+   "partNumber": "SN74HC165N",
+   "pins": [
+    {
+     "name": "PL",
+     "note": "Pin 1. Load, active low."
+    },
+    {
+     "name": "CP",
+     "note": "Pin 2. Clock."
+    },
+    {
+     "name": "D4",
+     "note": "Pin 3. Input 4."
+    },
+    {
+     "name": "D5",
+     "note": "Pin 4. Input 5."
+    },
+    {
+     "name": "D6",
+     "note": "Pin 5. Input 6."
+    },
+    {
+     "name": "D7",
+     "note": "Pin 6. Input 7."
+    },
+    {
+     "name": "Q7N",
+     "note": "Pin 7. Inverted serial out; usually unused."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 8. Ground."
+    },
+    {
+     "name": "Q7",
+     "note": "Pin 9. Serial out, to the microcontroller."
+    },
+    {
+     "name": "DS",
+     "note": "Pin 10. Serial in, from the next chip when chaining."
+    },
+    {
+     "name": "D0",
+     "note": "Pin 11. Input 0."
+    },
+    {
+     "name": "D1",
+     "note": "Pin 12. Input 1."
+    },
+    {
+     "name": "D2",
+     "note": "Pin 13. Input 2."
+    },
+    {
+     "name": "D3",
+     "note": "Pin 14. Input 3."
+    },
+    {
+     "name": "CE",
+     "note": "Pin 15. Clock enable, active low: tie to GND."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 16. Power, 2–6V."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Reads 8 inputs using 3 microcontroller pins.",
+   "supplierCode": "",
+   "uses": [
+    "Reading lots of buttons or switches"
+   ],
+   "value": "74HC165"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "logic:cd4013",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving SET and RST floating"
+   ],
+   "name": "Dual D flip-flop",
+   "notes": "On each rising clock edge, Q copies D. Wire Q-bar back to D and it toggles on every clock, halving the frequency.",
+   "partNumber": "CD4013BE",
+   "pins": [
+    {
+     "name": "Q1",
+     "note": "Pin 1. Output 1."
+    },
+    {
+     "name": "Q1N",
+     "note": "Pin 2. Output 1, inverted."
+    },
+    {
+     "name": "CLK1",
+     "note": "Pin 3. Clock 1."
+    },
+    {
+     "name": "RST1",
+     "note": "Pin 4. Reset 1; tie to GND."
+    },
+    {
+     "name": "D1",
+     "note": "Pin 5. Data 1."
+    },
+    {
+     "name": "SET1",
+     "note": "Pin 6. Set 1; tie to GND."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 7. Ground (VSS)."
+    },
+    {
+     "name": "SET2",
+     "note": "Pin 8. Set 2; tie to GND."
+    },
+    {
+     "name": "D2",
+     "note": "Pin 9. Data 2."
+    },
+    {
+     "name": "RST2",
+     "note": "Pin 10. Reset 2; tie to GND."
+    },
+    {
+     "name": "CLK2",
+     "note": "Pin 11. Clock 2."
+    },
+    {
+     "name": "Q2N",
+     "note": "Pin 12. Output 2, inverted."
+    },
+    {
+     "name": "Q2",
+     "note": "Pin 13. Output 2."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 14. Power, 3–15V (VDD)."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Two one-bit memories that change on a clock edge.",
+   "supplierCode": "",
+   "uses": [
+    "Push-on/push-off switches",
+    "Dividing a frequency by 2"
+   ],
+   "value": "CD4013"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "logic:cd4060",
+   "layout": "chip",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Leaving RST floating"
+   ],
+   "name": "Counter with oscillator",
+   "notes": "Add a resistor and capacitor (or crystal) and it counts up by itself. Each output toggles at half the rate of the one before, so Q14 can be minutes or hours.",
+   "partNumber": "CD4060BE",
+   "pins": [
+    {
+     "name": "Q12",
+     "note": "Pin 1. Divide by 4096."
+    },
+    {
+     "name": "Q13",
+     "note": "Pin 2. Divide by 8192."
+    },
+    {
+     "name": "Q14",
+     "note": "Pin 3. Divide by 16384."
+    },
+    {
+     "name": "Q6",
+     "note": "Pin 4. Divide by 64."
+    },
+    {
+     "name": "Q5",
+     "note": "Pin 5. Divide by 32."
+    },
+    {
+     "name": "Q7",
+     "note": "Pin 6. Divide by 128."
+    },
+    {
+     "name": "Q4",
+     "note": "Pin 7. Divide by 16."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 8. Ground (VSS)."
+    },
+    {
+     "name": "OUT1",
+     "note": "Pin 9. Oscillator out (to the capacitor)."
+    },
+    {
+     "name": "OUT2",
+     "note": "Pin 10. Oscillator out (to the timing resistor)."
+    },
+    {
+     "name": "IN",
+     "note": "Pin 11. Oscillator in."
+    },
+    {
+     "name": "RST",
+     "note": "Pin 12. Reset: high clears the count; tie to GND to run."
+    },
+    {
+     "name": "Q9",
+     "note": "Pin 13. Divide by 512."
+    },
+    {
+     "name": "Q8",
+     "note": "Pin 14. Divide by 256."
+    },
+    {
+     "name": "Q10",
+     "note": "Pin 15. Divide by 1024."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 16. Power, 3–15V (VDD)."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "A notch or dot marks pin 1. Fit it the way the drawing shows, ideally in a socket.",
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A 14-stage counter with its own oscillator: long timers from one chip.",
+   "supplierCode": "",
+   "uses": [
+    "Long delays and timers",
+    "Clock dividers from a 32.768kHz crystal"
+   ],
+   "value": "CD4060"
+  }
+ ],
+ "summary": "74HC gates, a decoder, a multiplexer, shift and counter chips: building blocks for logic without code.",
+ "version": 1
+}

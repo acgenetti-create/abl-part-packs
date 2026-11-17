@@ -1,0 +1,425 @@
+{
+ "format": 1,
+ "icon": "fan",
+ "id": "motors",
+ "name": "Motors & motion",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board. The TB6612FNG wastes much less power.",
+   "datasheet": "",
+   "id": "motors:l298n",
+   "layout": "row",
+   "maker": "STMicroelectronics",
+   "mistakes": [
+    "Grounds not joined",
+    "Expecting full battery voltage at the motor (it drops about 2V)"
+   ],
+   "name": "Motor driver board (L298N)",
+   "notes": "A dual H-bridge on a board with a heatsink and a 5V regulator. IN pins set direction; ENA/ENB set speed with PWM.",
+   "partNumber": "L298N",
+   "pins": [
+    {
+     "name": "IN1",
+     "note": "Motor A direction 1."
+    },
+    {
+     "name": "IN2",
+     "note": "Motor A direction 2."
+    },
+    {
+     "name": "IN3",
+     "note": "Motor B direction 1."
+    },
+    {
+     "name": "IN4",
+     "note": "Motor B direction 2."
+    },
+    {
+     "name": "ENA",
+     "note": "Motor A speed (PWM); jumper for full speed."
+    },
+    {
+     "name": "ENB",
+     "note": "Motor B speed (PWM)."
+    },
+    {
+     "name": "+12V",
+     "note": "Motor power, 5–35V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground; join to the microcontroller's."
+    },
+    {
+     "name": "+5V",
+     "note": "5V out (with the jumper) or in."
+    },
+    {
+     "name": "OUT1",
+     "note": "Motor A."
+    },
+    {
+     "name": "OUT2",
+     "note": "Motor A."
+    },
+    {
+     "name": "OUT3",
+     "note": "Motor B."
+    },
+    {
+     "name": "OUT4",
+     "note": "Motor B."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Drives two DC motors forward and back, up to 2A each.",
+   "supplierCode": "",
+   "uses": [
+    "Robot cars",
+    "Pumps that run both ways"
+   ],
+   "value": "L298N"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "motors:tb6612",
+   "layout": "twoRows",
+   "maker": "Toshiba",
+   "mistakes": [
+    "Leaving STBY low, so nothing moves"
+   ],
+   "name": "Motor driver (TB6612FNG)",
+   "notes": "A modern dual H-bridge: cooler and more efficient than the L298N, up to 1.2A per motor.",
+   "partNumber": "TB6612FNG",
+   "pins": [
+    {
+     "name": "PWMA",
+     "note": "Motor A speed."
+    },
+    {
+     "name": "AIN2",
+     "note": "Motor A direction 2."
+    },
+    {
+     "name": "AIN1",
+     "note": "Motor A direction 1."
+    },
+    {
+     "name": "STBY",
+     "note": "Standby: high to run."
+    },
+    {
+     "name": "BIN1",
+     "note": "Motor B direction 1."
+    },
+    {
+     "name": "BIN2",
+     "note": "Motor B direction 2."
+    },
+    {
+     "name": "PWMB",
+     "note": "Motor B speed."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VM",
+     "note": "Motor power, up to 13.5V."
+    },
+    {
+     "name": "VCC",
+     "note": "Logic power, 2.7–5.5V."
+    },
+    {
+     "name": "GND2",
+     "note": "Ground."
+    },
+    {
+     "name": "AO1",
+     "note": "Motor A."
+    },
+    {
+     "name": "AO2",
+     "note": "Motor A."
+    },
+    {
+     "name": "BO2",
+     "note": "Motor B."
+    },
+    {
+     "name": "BO1",
+     "note": "Motor B."
+    },
+    {
+     "name": "GND3",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 6,
+   "summary": "A small, efficient driver for two DC motors.",
+   "supplierCode": "",
+   "uses": [
+    "Small robots",
+    "Battery-powered motor projects"
+   ],
+   "value": "TB6612FNG"
+  },
+  {
+   "buyLink": "",
+   "choosing": "It fits the same sockets as the A4988, but check which way round.",
+   "datasheet": "",
+   "id": "motors:drv8825",
+   "layout": "twoRows",
+   "maker": "Texas Instruments",
+   "mistakes": [
+    "Unplugging the motor while powered",
+    "Not setting the current limit"
+   ],
+   "name": "Stepper driver (DRV8825)",
+   "notes": "Like the A4988 but with finer steps and higher voltage (to 45V). One pulse on STEP moves one step.",
+   "partNumber": "DRV8825",
+   "pins": [
+    {
+     "name": "EN",
+     "note": "Enable, active low."
+    },
+    {
+     "name": "M0",
+     "note": "Microstep select 0."
+    },
+    {
+     "name": "M1",
+     "note": "Microstep select 1."
+    },
+    {
+     "name": "M2",
+     "note": "Microstep select 2."
+    },
+    {
+     "name": "RST",
+     "note": "Reset; join to SLP."
+    },
+    {
+     "name": "SLP",
+     "note": "Sleep; join to RST."
+    },
+    {
+     "name": "STEP",
+     "note": "Step pulses."
+    },
+    {
+     "name": "DIR",
+     "note": "Direction."
+    },
+    {
+     "name": "VMOT",
+     "note": "Motor power, 8.2–45V, with 100µF."
+    },
+    {
+     "name": "GND",
+     "note": "Motor ground."
+    },
+    {
+     "name": "B2",
+     "note": "Coil B."
+    },
+    {
+     "name": "B1",
+     "note": "Coil B."
+    },
+    {
+     "name": "A1",
+     "note": "Coil A."
+    },
+    {
+     "name": "A2",
+     "note": "Coil A."
+    },
+    {
+     "name": "FAULT",
+     "note": "Fault out; usually unused."
+    },
+    {
+     "name": "GND2",
+     "note": "Logic ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 5,
+   "summary": "Drives a stepper motor with up to 1/32 microstepping.",
+   "supplierCode": "",
+   "uses": [
+    "3D printers and CNC"
+   ],
+   "value": "DRV8825"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "motors:uln2003-board",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Expecting speed: it turns slowly"
+   ],
+   "name": "Stepper board (ULN2003) for 28BYJ-48",
+   "notes": "A driver board with LEDs that show each coil. Four pins step the motor; it plugs straight into the 28BYJ-48.",
+   "partNumber": "ULN2003",
+   "pins": [
+    {
+     "name": "IN1",
+     "note": "Coil 1."
+    },
+    {
+     "name": "IN2",
+     "note": "Coil 2."
+    },
+    {
+     "name": "IN3",
+     "note": "Coil 3."
+    },
+    {
+     "name": "IN4",
+     "note": "Coil 4."
+    },
+    {
+     "name": "+",
+     "note": "Motor power, 5V."
+    },
+    {
+     "name": "−",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Runs the cheap 28BYJ-48 geared stepper.",
+   "supplierCode": "",
+   "uses": [
+    "Slow, precise turning: blinds, clocks, turntables"
+   ],
+   "value": "ULN2003"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "motors:bts7960",
+   "layout": "row",
+   "maker": "Infineon",
+   "mistakes": [
+    "Thin wires for the motor current"
+   ],
+   "name": "High-current motor driver (BTS7960)",
+   "notes": "Two half-bridges for one large motor, with current sense outputs. RPWM and LPWM set speed in each direction.",
+   "partNumber": "BTS7960",
+   "pins": [
+    {
+     "name": "RPWM",
+     "note": "Forward speed (PWM)."
+    },
+    {
+     "name": "LPWM",
+     "note": "Reverse speed (PWM)."
+    },
+    {
+     "name": "R_EN",
+     "note": "Forward enable: high."
+    },
+    {
+     "name": "L_EN",
+     "note": "Reverse enable: high."
+    },
+    {
+     "name": "R_IS",
+     "note": "Forward current sense."
+    },
+    {
+     "name": "L_IS",
+     "note": "Reverse current sense."
+    },
+    {
+     "name": "VCC",
+     "note": "Logic power, 5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Drives one big DC motor, up to 40A.",
+   "supplierCode": "",
+   "uses": [
+    "Wheelchair-sized motors, ride-on toys, winches"
+   ],
+   "value": "BTS7960"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "motors:relay-module",
+   "layout": "twoRows",
+   "maker": "",
+   "mistakes": [
+    "Switching mains on a homemade board; use an enclosed, rated module and get help if unsure",
+    "Some modules turn on when IN is low"
+   ],
+   "name": "Relay module (1 channel)",
+   "notes": "Has the transistor and diode built in: a microcontroller pin switches the relay; the contacts switch your device.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 5V (check yours)."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "IN",
+     "note": "Control, from a microcontroller pin."
+    },
+    {
+     "name": "COM",
+     "note": "Common contact."
+    },
+    {
+     "name": "NO",
+     "note": "Joined to COM when on."
+    },
+    {
+     "name": "NC",
+     "note": "Joined to COM when off."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "K",
+   "rowGap": 8,
+   "summary": "A relay with its driver, ready to wire to a microcontroller.",
+   "supplierCode": "",
+   "uses": [
+    "Switching lamps, pumps and fans from a microcontroller"
+   ],
+   "value": "5V"
+  }
+ ],
+ "summary": "Motor driver boards, stepper drivers and relay modules for wheels, arms, pumps and fans.",
+ "version": 1
+}

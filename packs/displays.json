@@ -1,0 +1,377 @@
+{
+ "format": 1,
+ "icon": "display",
+ "id": "displays",
+ "name": "Displays & LEDs",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "displays:tm1637",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Expecting it to be I²C; it uses its own two-wire protocol"
+   ],
+   "name": "4-digit display (TM1637)",
+   "notes": "A clock-style 4-digit display with a driver chip, so it needs just two data pins.",
+   "partNumber": "TM1637",
+   "pins": [
+    {
+     "name": "CLK",
+     "note": "Clock, to any pin."
+    },
+    {
+     "name": "DIO",
+     "note": "Data, to any pin."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 3.3–5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "DS",
+   "rowGap": 3,
+   "summary": "Shows four digits using two wires.",
+   "supplierCode": "",
+   "uses": [
+    "Clocks and timers",
+    "Counters"
+   ],
+   "value": "TM1637"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "displays:max7219",
+   "layout": "row",
+   "maker": "Analog Devices",
+   "mistakes": [
+    "Powering many modules from a microcontroller's 5V pin"
+   ],
+   "name": "8×8 LED matrix (MAX7219)",
+   "notes": "A MAX7219 driver runs an 8×8 matrix. Modules chain to make scrolling signs.",
+   "partNumber": "MAX7219",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "DIN",
+     "note": "Data in."
+    },
+    {
+     "name": "CS",
+     "note": "Chip select (load)."
+    },
+    {
+     "name": "CLK",
+     "note": "Clock."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "DS",
+   "rowGap": 3,
+   "summary": "64 LEDs you control with three wires.",
+   "supplierCode": "",
+   "uses": [
+    "Scrolling text",
+    "Simple pixel games"
+   ],
+   "value": "MAX7219"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "displays:nokia5110",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "5V signals on a 3.3V screen"
+   ],
+   "name": "Nokia 5110 screen",
+   "notes": "A cheap, low-power graphic screen from old phones, driven over SPI.",
+   "partNumber": "PCD8544",
+   "pins": [
+    {
+     "name": "RST",
+     "note": "Reset."
+    },
+    {
+     "name": "CE",
+     "note": "Chip enable."
+    },
+    {
+     "name": "DC",
+     "note": "Data/command select."
+    },
+    {
+     "name": "DIN",
+     "note": "Data in."
+    },
+    {
+     "name": "CLK",
+     "note": "Clock."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 3.3V."
+    },
+    {
+     "name": "BL",
+     "note": "Backlight, through a resistor."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "DS",
+   "rowGap": 3,
+   "summary": "An 84×48 monochrome screen with a backlight.",
+   "supplierCode": "",
+   "uses": [
+    "Battery-powered readouts"
+   ],
+   "value": "PCD8544"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "displays:lcd-i2c",
+   "layout": "row",
+   "maker": "NXP",
+   "mistakes": [
+    "Contrast trimmer not adjusted, so the screen looks blank",
+    "Wrong I²C address (0x27 or 0x3F)"
+   ],
+   "name": "LCD I²C backpack",
+   "notes": "This small board solders to the back of a character LCD and lets a microcontroller drive it over I²C.",
+   "partNumber": "PCF8574",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 5V."
+    },
+    {
+     "name": "SDA",
+     "note": "I²C data."
+    },
+    {
+     "name": "SCL",
+     "note": "I²C clock."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Runs a 16×2 LCD with just two wires.",
+   "supplierCode": "",
+   "uses": [
+    "Adding a text display with few pins"
+   ],
+   "value": "PCF8574"
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "displays:ledbar10",
+   "layout": "chip",
+   "maker": "",
+   "mistakes": [
+    "One resistor for all ten LEDs"
+   ],
+   "name": "10-segment LED bar graph",
+   "notes": "Ten separate LEDs in one package: each has its own anode and cathode.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "A1",
+     "note": "Pin 1. Anode of LED 1, through its own resistor."
+    },
+    {
+     "name": "A2",
+     "note": "Pin 2. Anode of LED 2, through its own resistor."
+    },
+    {
+     "name": "A3",
+     "note": "Pin 3. Anode of LED 3, through its own resistor."
+    },
+    {
+     "name": "A4",
+     "note": "Pin 4. Anode of LED 4, through its own resistor."
+    },
+    {
+     "name": "A5",
+     "note": "Pin 5. Anode of LED 5, through its own resistor."
+    },
+    {
+     "name": "A6",
+     "note": "Pin 6. Anode of LED 6, through its own resistor."
+    },
+    {
+     "name": "A7",
+     "note": "Pin 7. Anode of LED 7, through its own resistor."
+    },
+    {
+     "name": "A8",
+     "note": "Pin 8. Anode of LED 8, through its own resistor."
+    },
+    {
+     "name": "A9",
+     "note": "Pin 9. Anode of LED 9, through its own resistor."
+    },
+    {
+     "name": "A10",
+     "note": "Pin 10. Anode of LED 10, through its own resistor."
+    },
+    {
+     "name": "K10",
+     "note": "Pin 11. Cathode of LED 10."
+    },
+    {
+     "name": "K9",
+     "note": "Pin 12. Cathode of LED 9."
+    },
+    {
+     "name": "K8",
+     "note": "Pin 13. Cathode of LED 8."
+    },
+    {
+     "name": "K7",
+     "note": "Pin 14. Cathode of LED 7."
+    },
+    {
+     "name": "K6",
+     "note": "Pin 15. Cathode of LED 6."
+    },
+    {
+     "name": "K5",
+     "note": "Pin 16. Cathode of LED 5."
+    },
+    {
+     "name": "K4",
+     "note": "Pin 17. Cathode of LED 4."
+    },
+    {
+     "name": "K3",
+     "note": "Pin 18. Cathode of LED 3."
+    },
+    {
+     "name": "K2",
+     "note": "Pin 19. Cathode of LED 2."
+    },
+    {
+     "name": "K1",
+     "note": "Pin 20. Cathode of LED 1."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "Anodes are usually on the side with the printed label; check yours with a battery and resistor.",
+   "prefix": "DS",
+   "rowGap": 3,
+   "summary": "Ten LEDs in a row, for level meters.",
+   "supplierCode": "",
+   "uses": [
+    "Volume and battery meters"
+   ],
+   "value": "10 LEDs"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pinouts vary; this is the common 5641AS. A TM1637 module is easier.",
+   "datasheet": "",
+   "id": "displays:4digit-cc",
+   "layout": "chip",
+   "maker": "",
+   "mistakes": [
+    "No resistor on each segment",
+    "Driving a digit's common pin straight from a microcontroller with all segments on"
+   ],
+   "name": "4-digit 7-segment (common cathode)",
+   "notes": "Segments are shared between digits: the microcontroller lights one digit at a time, fast enough that all four look on.",
+   "partNumber": "5641AS",
+   "pins": [
+    {
+     "name": "E",
+     "note": "Pin 1. Segment E."
+    },
+    {
+     "name": "D",
+     "note": "Pin 2. Segment D."
+    },
+    {
+     "name": "DP",
+     "note": "Pin 3. Decimal point."
+    },
+    {
+     "name": "C",
+     "note": "Pin 4. Segment C."
+    },
+    {
+     "name": "G",
+     "note": "Pin 5. Segment G."
+    },
+    {
+     "name": "DIG4",
+     "note": "Pin 6. Digit 4 common."
+    },
+    {
+     "name": "B",
+     "note": "Pin 7. Segment B."
+    },
+    {
+     "name": "DIG3",
+     "note": "Pin 8. Digit 3 common."
+    },
+    {
+     "name": "DIG2",
+     "note": "Pin 9. Digit 2 common."
+    },
+    {
+     "name": "F",
+     "note": "Pin 10. Segment F."
+    },
+    {
+     "name": "A",
+     "note": "Pin 11. Segment A."
+    },
+    {
+     "name": "DIG1",
+     "note": "Pin 12. Digit 1 common."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "DS",
+   "rowGap": 6,
+   "summary": "Four digits you multiplex yourself.",
+   "supplierCode": "",
+   "uses": [
+    "Clocks and counters"
+   ],
+   "value": "5641AS"
+  }
+ ],
+ "summary": "Number displays, LED matrices, small screens and LED bar graphs.",
+ "version": 1
+}

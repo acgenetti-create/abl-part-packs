@@ -1,0 +1,335 @@
+{
+ "format": 1,
+ "icon": "cable.connector",
+ "id": "connectors",
+ "name": "Connectors",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:isp6",
+   "layout": "twoRows",
+   "maker": "",
+   "mistakes": [
+    "Cable plugged in the wrong way round"
+   ],
+   "name": "ISP programming header (2×3)",
+   "notes": "The standard 6-pin header used to program ATmega and ATtiny chips with a programmer.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "MISO",
+     "note": "Pin 1. To the chip's MISO."
+    },
+    {
+     "name": "SCK",
+     "note": "Pin 3. To SCK."
+    },
+    {
+     "name": "RST",
+     "note": "Pin 5. To RESET."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 2. Power."
+    },
+    {
+     "name": "MOSI",
+     "note": "Pin 4. To MOSI."
+    },
+    {
+     "name": "GND",
+     "note": "Pin 6. Ground."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "Pin 1 (MISO) is marked by a triangle or square pad.",
+   "prefix": "J",
+   "rowGap": 1,
+   "summary": "For loading code onto bare AVR chips.",
+   "supplierCode": "",
+   "uses": [
+    "Programming a bare ATmega328P or ATtiny"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:ftdi6",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Mixing 3.3V and 5V adapters"
+   ],
+   "name": "FTDI serial header (1×6)",
+   "notes": "The common 6-pin header for USB-serial adapters, used to program boards like the Pro Mini.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "CTS",
+     "note": "Clear to send; usually unused."
+    },
+    {
+     "name": "VCC",
+     "note": "Power from the adapter."
+    },
+    {
+     "name": "TX",
+     "note": "Adapter's TX, to the board's RX."
+    },
+    {
+     "name": "RX",
+     "note": "Adapter's RX, from the board's TX."
+    },
+    {
+     "name": "DTR",
+     "note": "Resets the board for uploading (via 100nF)."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "J",
+   "rowGap": 3,
+   "summary": "For a USB-serial adapter.",
+   "supplierCode": "",
+   "uses": [
+    "Programming and debugging"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:idc10",
+   "layout": "twoRows",
+   "maker": "",
+   "mistakes": [
+    "Pin numbering: odd pins on one row, even on the other"
+   ],
+   "name": "Ribbon cable header (2×5)",
+   "notes": "Connects a 10-wire flat cable to the board. The box has a slot so the cable only fits one way.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "Pin 1."
+    },
+    {
+     "name": "3",
+     "note": "Pin 3."
+    },
+    {
+     "name": "5",
+     "note": "Pin 5."
+    },
+    {
+     "name": "7",
+     "note": "Pin 7."
+    },
+    {
+     "name": "9",
+     "note": "Pin 9."
+    },
+    {
+     "name": "2",
+     "note": "Pin 2."
+    },
+    {
+     "name": "4",
+     "note": "Pin 4."
+    },
+    {
+     "name": "6",
+     "note": "Pin 6."
+    },
+    {
+     "name": "8",
+     "note": "Pin 8."
+    },
+    {
+     "name": "10",
+     "note": "Pin 10."
+    }
+   ],
+   "pitch": 1,
+   "polarity": "The slot in the box sets the way round; pin 1 has a triangle.",
+   "prefix": "J",
+   "rowGap": 1,
+   "summary": "A 10-pin box header for ribbon cables.",
+   "supplierCode": "",
+   "uses": [
+    "Joining two boards",
+    "Panel connections"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "XH spacing is 2.5 mm, very close to 0.1 in.",
+   "datasheet": "",
+   "id": "connectors:jst-xh2",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Assuming pin 1 is + on every pack"
+   ],
+   "name": "JST-XH 2-pin",
+   "notes": "Plugs in only one way, so + and − can't be swapped.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "Pin 1."
+    },
+    {
+     "name": "2",
+     "note": "Pin 2."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "J",
+   "rowGap": 3,
+   "summary": "A small polarised connector, common on battery packs.",
+   "supplierCode": "",
+   "uses": [
+    "Battery packs",
+    "Sensors and fans"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:jst-xh4",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Crimping wires in a different order on each end"
+   ],
+   "name": "JST-XH 4-pin",
+   "notes": "Plugs in only one way.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "Pin 1."
+    },
+    {
+     "name": "2",
+     "note": "Pin 2."
+    },
+    {
+     "name": "3",
+     "note": "Pin 3."
+    },
+    {
+     "name": "4",
+     "note": "Pin 4."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "J",
+   "rowGap": 3,
+   "summary": "A 4-pin polarised connector.",
+   "supplierCode": "",
+   "uses": [
+    "I²C sensors",
+    "Balance leads"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:terminal4",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Clamping on the insulation"
+   ],
+   "name": "Screw terminal (4)",
+   "notes": "Four screw terminals at 5.08 mm spacing.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "1",
+     "note": "Wire 1."
+    },
+    {
+     "name": "2",
+     "note": "Wire 2."
+    },
+    {
+     "name": "3",
+     "note": "Wire 3."
+    },
+    {
+     "name": "4",
+     "note": "Wire 4."
+    }
+   ],
+   "pitch": 2,
+   "prefix": "J",
+   "rowGap": 3,
+   "summary": "Clamps four wires with screws.",
+   "supplierCode": "",
+   "uses": [
+    "Motor and power wiring",
+    "Sensors on long wires"
+   ],
+   "value": ""
+  },
+  {
+   "buyLink": "",
+   "choosing": "",
+   "datasheet": "",
+   "id": "connectors:usb-a",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "Supplying more current than your power source allows"
+   ],
+   "name": "USB-A socket",
+   "notes": "Gives 5V to whatever is plugged in, like a phone cable or a USB light.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "VBUS",
+     "note": "5V out."
+    },
+    {
+     "name": "D−",
+     "note": "Data −; unused for power only."
+    },
+    {
+     "name": "D+",
+     "note": "Data +; unused for power only."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "J",
+   "rowGap": 3,
+   "summary": "A full-size USB socket, to power USB gadgets.",
+   "supplierCode": "",
+   "uses": [
+    "Charging ports"
+   ],
+   "value": ""
+  }
+ ],
+ "summary": "Programming headers, plug-in connectors and terminal blocks for wiring boards together.",
+ "version": 1
+}

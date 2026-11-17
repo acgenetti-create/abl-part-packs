@@ -1,0 +1,364 @@
+{
+ "format": 1,
+ "icon": "antenna.radiowaves.left.and.right",
+ "id": "radio",
+ "name": "Radio & communication",
+ "parts": [
+  {
+   "buyLink": "",
+   "choosing": "Pin 1 (GND) has the square pad.",
+   "datasheet": "",
+   "id": "radio:nrf24l01",
+   "layout": "twoRows",
+   "maker": "Nordic",
+   "mistakes": [
+    "5V power",
+    "No 10µF capacitor across VCC and GND, causing dropouts"
+   ],
+   "name": "2.4GHz radio (nRF24L01+)",
+   "notes": "Sends small packets of data up to about 100 m (more with the antenna version). Talks to the microcontroller over SPI.",
+   "partNumber": "NRF24L01+",
+   "pins": [
+    {
+     "name": "GND",
+     "note": "Pin 1. Ground."
+    },
+    {
+     "name": "CE",
+     "note": "Pin 3. Chip enable."
+    },
+    {
+     "name": "SCK",
+     "note": "Pin 5. SPI clock."
+    },
+    {
+     "name": "MISO",
+     "note": "Pin 7. SPI data out."
+    },
+    {
+     "name": "VCC",
+     "note": "Pin 2. Power, 3.3V only."
+    },
+    {
+     "name": "CSN",
+     "note": "Pin 4. SPI chip select."
+    },
+    {
+     "name": "MOSI",
+     "note": "Pin 6. SPI data in."
+    },
+    {
+     "name": "IRQ",
+     "note": "Pin 8. Interrupt, optional."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 1,
+   "summary": "Cheap wireless links between microcontrollers.",
+   "supplierCode": "",
+   "uses": [
+    "Remote controls",
+    "Wireless sensors"
+   ],
+   "value": "nRF24L01+"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:hc12",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "TX to TX: they cross over"
+   ],
+   "name": "Long-range serial radio (HC-12)",
+   "notes": "Whatever goes in one HC-12's RX comes out of the other's TX. No library needed.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 3.2–5.5V."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "RXD",
+     "note": "Serial in."
+    },
+    {
+     "name": "TXD",
+     "note": "Serial out."
+    },
+    {
+     "name": "SET",
+     "note": "Low to change settings."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A wireless serial cable, up to about 1 km.",
+   "supplierCode": "",
+   "uses": [
+    "Long-range sensors",
+    "Remote switches"
+   ],
+   "value": "HC-12"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:rc522",
+   "layout": "row",
+   "maker": "NXP",
+   "mistakes": [
+    "5V power"
+   ],
+   "name": "RFID reader (RC522)",
+   "notes": "Reads 13.56MHz cards and tags over SPI, a few centimetres away.",
+   "partNumber": "MFRC522",
+   "pins": [
+    {
+     "name": "SDA",
+     "note": "SPI chip select."
+    },
+    {
+     "name": "SCK",
+     "note": "SPI clock."
+    },
+    {
+     "name": "MOSI",
+     "note": "SPI data in."
+    },
+    {
+     "name": "MISO",
+     "note": "SPI data out."
+    },
+    {
+     "name": "IRQ",
+     "note": "Interrupt, unused."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "RST",
+     "note": "Reset."
+    },
+    {
+     "name": "3.3V",
+     "note": "Power, 3.3V only."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Reads RFID cards and key fobs.",
+   "supplierCode": "",
+   "uses": [
+    "Door locks and attendance",
+    "Toys that react to cards"
+   ],
+   "value": "RC522"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:max485",
+   "layout": "twoRows",
+   "maker": "Analog Devices",
+   "mistakes": [
+    "Forgetting to switch DE and RE when sending"
+   ],
+   "name": "RS-485 module (MAX485)",
+   "notes": "Turns a microcontroller's serial into RS-485, which works over long twisted-pair cable and lets many devices share it.",
+   "partNumber": "MAX485",
+   "pins": [
+    {
+     "name": "RO",
+     "note": "Receive out, to RX."
+    },
+    {
+     "name": "RE",
+     "note": "Receive enable, active low."
+    },
+    {
+     "name": "DE",
+     "note": "Transmit enable."
+    },
+    {
+     "name": "DI",
+     "note": "Transmit in, from TX."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 5V."
+    },
+    {
+     "name": "B",
+     "note": "Line B."
+    },
+    {
+     "name": "A",
+     "note": "Line A."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 6,
+   "summary": "Long wired serial links, up to 1200 m.",
+   "supplierCode": "",
+   "uses": [
+    "Sensors far from the controller",
+    "Modbus devices"
+   ],
+   "value": "MAX485"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:mcp2515",
+   "layout": "row",
+   "maker": "Microchip",
+   "mistakes": [
+    "Sending on a car's bus without knowing what it does"
+   ],
+   "name": "CAN bus module (MCP2515)",
+   "notes": "A CAN controller and transceiver: lets a microcontroller read or send on a CAN bus, like a car's.",
+   "partNumber": "MCP2515",
+   "pins": [
+    {
+     "name": "INT",
+     "note": "Interrupt out."
+    },
+    {
+     "name": "SCK",
+     "note": "SPI clock."
+    },
+    {
+     "name": "SI",
+     "note": "SPI data in."
+    },
+    {
+     "name": "SO",
+     "note": "SPI data out."
+    },
+    {
+     "name": "CS",
+     "note": "SPI chip select."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 5V."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Connects to car and machine CAN networks.",
+   "supplierCode": "",
+   "uses": [
+    "Reading car data",
+    "Robot networks"
+   ],
+   "value": "MCP2515"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:rf433-tx",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "No antenna: a 17 cm wire helps a lot"
+   ],
+   "name": "433MHz transmitter",
+   "notes": "Sends on/off pulses at 433MHz. Pairs with the 433MHz receiver for simple remotes.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "DATA",
+     "note": "Data in."
+    },
+    {
+     "name": "VCC",
+     "note": "Power, 3–12V (more volts, more range)."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "A very simple one-way radio transmitter.",
+   "supplierCode": "",
+   "uses": [
+    "Simple remotes",
+    "Controlling plug-in remote sockets"
+   ],
+   "value": "FS1000A"
+  },
+  {
+   "buyLink": "",
+   "choosing": "Pin order varies between makers of the same module. Match the labels printed on yours before ordering a board.",
+   "datasheet": "",
+   "id": "radio:rf433-rx",
+   "layout": "row",
+   "maker": "",
+   "mistakes": [
+    "No antenna"
+   ],
+   "name": "433MHz receiver",
+   "notes": "Outputs the pulses it hears. Libraries like RCSwitch decode them.",
+   "partNumber": "",
+   "pins": [
+    {
+     "name": "VCC",
+     "note": "Power, 5V."
+    },
+    {
+     "name": "DATA",
+     "note": "Data out."
+    },
+    {
+     "name": "DATA2",
+     "note": "Data out (joined to DATA)."
+    },
+    {
+     "name": "GND",
+     "note": "Ground."
+    }
+   ],
+   "pitch": 1,
+   "prefix": "U",
+   "rowGap": 3,
+   "summary": "Receives pulses from a 433MHz transmitter or remote.",
+   "supplierCode": "",
+   "uses": [
+    "Receiving remote buttons"
+   ],
+   "value": "XY-MK-5V"
+  }
+ ],
+ "summary": "Wireless links, RFID, and wired buses like RS-485 and CAN.",
+ "version": 1
+}

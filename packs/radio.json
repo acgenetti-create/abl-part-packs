@@ -120,7 +120,7 @@
     "5V power"
    ],
    "name": "RFID reader (RC522)",
-   "notes": "Reads 13.56MHz cards and tags over SPI, a few centimetres away.",
+   "notes": "Reads 13.56MHz cards and tags over SPI, up to about 2 in away.",
    "partNumber": "MFRC522",
    "pins": [
     {
@@ -360,5 +360,5 @@
   }
  ],
  "summary": "Wireless links, RFID, and wired buses like RS-485 and CAN.",
- "version": 1
+ "version": 2
 }

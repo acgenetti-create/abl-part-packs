@@ -112,7 +112,7 @@
     "Protecting inputs on long wires",
     "Car power"
    ],
-   "value": "SMBJ5.0A"
+   "value": "P6KE6.8A"
   },
   {
    "buyLink": "",
@@ -182,5 +182,5 @@
   }
  ],
  "summary": "Clock oscillators, crystals, protection diodes and noise filters.",
- "version": 1
+ "version": 2
 }

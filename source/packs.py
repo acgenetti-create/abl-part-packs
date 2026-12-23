@@ -130,7 +130,7 @@ PACKS.append({
 
 # ---------------------------------------------------------------- Power
 PACKS.append({
-    "id": "power", "name": "Power", "icon": "bolt.batteryblock", "version": 1,
+    "id": "power", "name": "Power", "icon": "bolt.batteryblock", "version": 2,
     "summary": "Battery holders, a lithium charger, regulators and power modules for running projects off batteries and adapters.",
     "parts": [
         part("power:tp4056", "Lithium charger module (TP4056)", "U", "Charges a single 3.7V lithium cell from USB.", "The TP4056 charges a lithium cell safely at up to 1A and stops when it's full. Versions with protection also cut off the battery if it runs too low or is shorted.",
@@ -144,7 +144,7 @@ PACKS.append({
         part("power:aa2-holder", "2 × AA battery holder", "BT", "Holds two AA cells for 3V.", "Two AA cells in series give about 3V (2.4V for rechargeables).",
              [("+", "Positive lead, usually red."), ("−", "Negative lead, usually black.")], pitch=3, value="3V",
              uses=["Low-power 3V projects", "LED badges and toys"], mistakes=["Expecting 5V parts to run on 3V"], polarity="Red is +."),
-        part("power:lm7812", "12V regulator (7812)", "U", "Gives a steady 12V from 15–35V.", "Like the 7805 but for 12V. It needs at least about 14.5V in, and turns the extra voltage into heat.",
+        part("power:lm7812", "12V regulator (7812)", "U", "Gives a steady 12V from 14.5–35V.", "Like the 7805 but for 12V. It needs at least about 14.5V in, and turns the extra voltage into heat.",
              [("IN", "Input, 14.5–35V."), ("GND", "Ground."), ("OUT", "Steady 12V out.")], value="12V", maker="STMicroelectronics", pn="L7812CV",
              uses=["12V fans and relays from a 24V supply"], mistakes=["Too little input voltage", "No heatsink when dropping a lot of voltage"], choosing="Add 0.33µF on the input and 0.1µF on the output."),
         part("power:lm7905", "Negative 5V regulator (7905)", "U", "Gives a steady −5V for op-amp circuits.", "For circuits that need a negative supply. Its pin order differs from the 7805.",
@@ -262,7 +262,7 @@ PACKS.append({
 
 # ---------------------------------------------------------------- Audio
 PACKS.append({
-    "id": "audio", "name": "Audio", "icon": "speaker.wave.2", "version": 1,
+    "id": "audio", "name": "Audio", "icon": "speaker.wave.2", "version": 2,
     "summary": "Amplifiers, an MP3 player module, microphones and speakers for projects that make or hear sound.",
     "parts": [
         part("audio:dfplayer", "MP3 player (DFPlayer Mini)", "U", "Plays MP3s from a microSD card.", "A complete MP3 player: put files on a card and play them by number over serial, or with buttons. It can drive a small speaker directly.",
@@ -283,14 +283,14 @@ PACKS.append({
              [("+", "Signal and power, through 2.2kΩ to +."), ("−", "Ground (joined to the case).")], pitch=2, value="9.7mm",
              uses=["Microphone preamps"], mistakes=["No bias resistor", "Wiring it backwards"], polarity="The − pin connects to the metal case."),
         part("audio:piezo", "Piezo disc", "BZ", "A thin disc that clicks, beeps, or senses knocks.", "Bends when voltage changes, making sound; and makes voltage when tapped, so it can sense knocks.",
-             [("+", "The centre (white ceramic)."), ("−", "The brass edge.")], pitch=3,
+             [("+", "The center (white ceramic)."), ("−", "The brass edge.")], pitch=3,
              uses=["Knock sensors", "Simple tones from a microcontroller pin"], mistakes=["As a knock sensor, missing a 1MΩ resistor across it to protect the input"]),
     ],
 })
 
 # ---------------------------------------------------------------- Radio & communication
 PACKS.append({
-    "id": "radio", "name": "Radio & communication", "icon": "antenna.radiowaves.left.and.right", "version": 1,
+    "id": "radio", "name": "Radio & communication", "icon": "antenna.radiowaves.left.and.right", "version": 2,
     "summary": "Wireless links, RFID, and wired buses like RS-485 and CAN.",
     "parts": [
         part("radio:nrf24l01", "2.4GHz radio (nRF24L01+)", "U", "Cheap wireless links between microcontrollers.", "Sends small packets of data up to about 100 m (more with the antenna version). Talks to the microcontroller over SPI.",
@@ -300,7 +300,7 @@ PACKS.append({
         part("radio:hc12", "Long-range serial radio (HC-12)", "U", "A wireless serial cable, up to about 1 km.", "Whatever goes in one HC-12's RX comes out of the other's TX. No library needed.",
              [("VCC", "Power, 3.2–5.5V."), ("GND", "Ground."), ("RXD", "Serial in."), ("TXD", "Serial out."), ("SET", "Low to change settings.")], value="HC-12",
              uses=["Long-range sensors", "Remote switches"], mistakes=["TX to TX: they cross over"], choosing=MODULE),
-        part("radio:rc522", "RFID reader (RC522)", "U", "Reads RFID cards and key fobs.", "Reads 13.56MHz cards and tags over SPI, a few centimetres away.",
+        part("radio:rc522", "RFID reader (RC522)", "U", "Reads RFID cards and key fobs.", "Reads 13.56MHz cards and tags over SPI, up to about 2 in away.",
              [("SDA", "SPI chip select."), ("SCK", "SPI clock."), ("MOSI", "SPI data in."), ("MISO", "SPI data out."), ("IRQ", "Interrupt, unused."), ("GND", "Ground."), ("RST", "Reset."), ("3.3V", "Power, 3.3V only.")],
              value="RC522", maker="NXP", pn="MFRC522", uses=["Door locks and attendance", "Toys that react to cards"], mistakes=["5V power"], choosing=MODULE),
         part("radio:max485", "RS-485 module (MAX485)", "U", "Long wired serial links, up to 1200 m.", "Turns a microcontroller's serial into RS-485, which works over long twisted-pair cable and lets many devices share it.",
@@ -321,7 +321,7 @@ PACKS.append({
 
 # ---------------------------------------------------------------- Connectors
 PACKS.append({
-    "id": "connectors", "name": "Connectors", "icon": "cable.connector", "version": 1,
+    "id": "connectors", "name": "Connectors", "icon": "cable.connector", "version": 2,
     "summary": "Programming headers, plug-in connectors and terminal blocks for wiring boards together.",
     "parts": [
         part("connectors:isp6", "ISP programming header (2×3)", "J", "For loading code onto bare AVR chips.", "The standard 6-pin header used to program ATmega and ATtiny chips with a programmer.",
@@ -333,9 +333,9 @@ PACKS.append({
         part("connectors:idc10", "Ribbon cable header (2×5)", "J", "A 10-pin box header for ribbon cables.", "Connects a 10-wire flat cable to the board. The box has a slot so the cable only fits one way.",
              [(str(i), f"Pin {i}.") for i in [1, 3, 5, 7, 9, 2, 4, 6, 8, 10]], layout="twoRows", gap=1, uses=["Joining two boards", "Panel connections"], mistakes=["Pin numbering: odd pins on one row, even on the other"],
              polarity="The slot in the box sets the way round; pin 1 has a triangle."),
-        part("connectors:jst-xh2", "JST-XH 2-pin", "J", "A small polarised connector, common on battery packs.", "Plugs in only one way, so + and − can't be swapped.",
+        part("connectors:jst-xh2", "JST-XH 2-pin", "J", "A small polarized connector, common on battery packs.", "Plugs in only one way, so + and − can't be swapped.",
              [("1", "Pin 1."), ("2", "Pin 2.")], pitch=1, uses=["Battery packs", "Sensors and fans"], mistakes=["Assuming pin 1 is + on every pack"], choosing="XH spacing is 2.5 mm, very close to 0.1 in."),
-        part("connectors:jst-xh4", "JST-XH 4-pin", "J", "A 4-pin polarised connector.", "Plugs in only one way.", [("1", "Pin 1."), ("2", "Pin 2."), ("3", "Pin 3."), ("4", "Pin 4.")],
+        part("connectors:jst-xh4", "JST-XH 4-pin", "J", "A 4-pin polarized connector.", "Plugs in only one way.", [("1", "Pin 1."), ("2", "Pin 2."), ("3", "Pin 3."), ("4", "Pin 4.")],
              uses=["I²C sensors", "Balance leads"], mistakes=["Crimping wires in a different order on each end"]),
         part("connectors:terminal4", "Screw terminal (4)", "J", "Clamps four wires with screws.", "Four screw terminals at 5.08 mm spacing.", [("1", "Wire 1."), ("2", "Wire 2."), ("3", "Wire 3."), ("4", "Wire 4.")],
              pitch=2, uses=["Motor and power wiring", "Sensors on long wires"], mistakes=["Clamping on the insulation"]),
@@ -346,7 +346,7 @@ PACKS.append({
 
 # ---------------------------------------------------------------- Timing & protection
 PACKS.append({
-    "id": "timing", "name": "Timing & protection", "icon": "clock", "version": 1,
+    "id": "timing", "name": "Timing & protection", "icon": "clock", "version": 2,
     "summary": "Clock oscillators, crystals, protection diodes and noise filters.",
     "parts": [
         part("timing:osc14", "Crystal oscillator (full can)", "Y", "A complete clock source: power in, square wave out.", "Unlike a bare crystal, it needs no capacitors: give it power and it outputs a clock signal.",
@@ -355,7 +355,7 @@ PACKS.append({
         part("timing:crystal32k", "Watch crystal (32.768kHz)", "Y", "The crystal in every watch.", "32,768 halves 15 times to exactly one second, so it's perfect for clocks.",
              [("1", "One side."), ("2", "Other side.")], value="32.768kHz", uses=["Real-time clocks"], mistakes=["Long traces or heat damage when soldering"]),
         part("timing:tvs", "TVS diode", "D", "Absorbs voltage spikes to protect a circuit.", "Does nothing in normal use, then clamps sudden spikes (from static, motors or long wires) before they reach your parts.",
-             [("A", "Anode, to ground."), ("K", "Cathode, the stripe, to the line being protected.")], pitch=4, value="SMBJ5.0A", pn="P6KE6.8A",
+             [("A", "Anode, to ground."), ("K", "Cathode, the stripe, to the line being protected.")], pitch=4, value="P6KE6.8A", pn="P6KE6.8A",
              uses=["Protecting inputs on long wires", "Car power"], mistakes=["Choosing one that clamps below your normal voltage"], polarity="The stripe marks the cathode on one-way TVS diodes."),
         part("timing:ferrite", "Ferrite bead", "FB", "Blocks high-frequency noise on a wire.", "Lets DC and low frequencies through but soaks up fast noise.", [("1", "One end."), ("2", "Other end.")], pitch=3,
              uses=["Keeping motor or Wi-Fi noise off a sensor's power"], mistakes=["Expecting it to filter low-frequency hum"]),

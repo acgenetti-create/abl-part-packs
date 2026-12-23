@@ -156,7 +156,7 @@
    "pitch": 1,
    "prefix": "U",
    "rowGap": 3,
-   "summary": "Gives a steady 12V from 15–35V.",
+   "summary": "Gives a steady 12V from 14.5–35V.",
    "supplierCode": "",
    "uses": [
     "12V fans and relays from a 24V supply"
@@ -320,5 +320,5 @@
   }
  ],
  "summary": "Battery holders, a lithium charger, regulators and power modules for running projects off batteries and adapters.",
- "version": 1
+ "version": 2
 }

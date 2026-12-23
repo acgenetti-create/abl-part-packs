@@ -311,7 +311,7 @@
    "pins": [
     {
      "name": "+",
-     "note": "The centre (white ceramic)."
+     "note": "The center (white ceramic)."
     },
     {
      "name": "−",
@@ -331,5 +331,5 @@
   }
  ],
  "summary": "Amplifiers, an MP3 player module, microphones and speakers for projects that make or hear sound.",
- "version": 1
+ "version": 2
 }

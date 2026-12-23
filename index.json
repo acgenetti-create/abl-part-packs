@@ -26,10 +26,10 @@
    "name": "Power",
    "summary": "Battery holders, a lithium charger, regulators and power modules for running projects off batteries and adapters.",
    "icon": "bolt.batteryblock",
-   "version": 1,
+   "version": 2,
    "parts": 8,
    "file": "packs/power.json",
-   "sha256": "5b9e2a2a4a8adf79326441b2dbf9a2e0a0e6928426498145d0a632317bc06c82"
+   "sha256": "ed3c22c066e48af8d8625c8c9dbc2a86a6fb5c77ee604ed2dba77f11007f89a9"
   },
   {
    "id": "sensors",
@@ -66,40 +66,40 @@
    "name": "Audio",
    "summary": "Amplifiers, an MP3 player module, microphones and speakers for projects that make or hear sound.",
    "icon": "speaker.wave.2",
-   "version": 1,
+   "version": 2,
    "parts": 6,
    "file": "packs/audio.json",
-   "sha256": "92fdad17a702ec8a19e6a1191359571319d6abf50062960e531225c289a9ff90"
+   "sha256": "56fbd5f01590090ea488fde44ed4860ac7dec74de8931dd9e0e5c9cfff5ed666"
   },
   {
    "id": "radio",
    "name": "Radio & communication",
    "summary": "Wireless links, RFID, and wired buses like RS-485 and CAN.",
    "icon": "antenna.radiowaves.left.and.right",
-   "version": 1,
+   "version": 2,
    "parts": 7,
    "file": "packs/radio.json",
-   "sha256": "f78e5077ae176471a6a5db11886f5d0b83b3308d98d4e06ce26465cf9b95b9a6"
+   "sha256": "7b2a61c32727ddae2c720389175abf3205ec1e3a6f908394d4389747f5f174f9"
   },
   {
    "id": "connectors",
    "name": "Connectors",
    "summary": "Programming headers, plug-in connectors and terminal blocks for wiring boards together.",
    "icon": "cable.connector",
-   "version": 1,
+   "version": 2,
    "parts": 7,
    "file": "packs/connectors.json",
-   "sha256": "d8886d1bcd4a7c003fe7df6d4b3f1d104db64dc30545bc71f1961a500d4434b0"
+   "sha256": "a2647a0f17c28834d49325cfb9a182a9337c7001d9c9ddab26a1f5b9b71d3a18"
   },
   {
    "id": "timing",
    "name": "Timing & protection",
    "summary": "Clock oscillators, crystals, protection diodes and noise filters.",
    "icon": "clock",
-   "version": 1,
+   "version": 2,
    "parts": 5,
    "file": "packs/timing.json",
-   "sha256": "d9868e26dc8ff883e74e3912797c34ae19ff6ac2fafc42135300782c0e78ca04"
+   "sha256": "4686830fec8ef1743e62350f16f5ca3b7606eba538db8d77c94db442b1a69498"
   }
  ]
 }

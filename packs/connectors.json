@@ -196,7 +196,7 @@
    "pitch": 1,
    "prefix": "J",
    "rowGap": 3,
-   "summary": "A small polarised connector, common on battery packs.",
+   "summary": "A small polarized connector, common on battery packs.",
    "supplierCode": "",
    "uses": [
     "Battery packs",
@@ -238,7 +238,7 @@
    "pitch": 1,
    "prefix": "J",
    "rowGap": 3,
-   "summary": "A 4-pin polarised connector.",
+   "summary": "A 4-pin polarized connector.",
    "supplierCode": "",
    "uses": [
     "I²C sensors",
@@ -331,5 +331,5 @@
   }
  ],
  "summary": "Programming headers, plug-in connectors and terminal blocks for wiring boards together.",
- "version": 1
+ "version": 2
 }
